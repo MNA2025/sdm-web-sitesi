@@ -28,8 +28,10 @@ Hedef: tasarımı tamamlamak, tüm sayfaları gerçek içerikle üretmek ve yay�
 3. Görsel seçimi değiştiyse → `powershell -File _araclar/gorseller.ps1`
 4. Çalışma dökümanını tazele → yerel sunucu açıkken `powershell -File _araclar/calisma_dokumani.ps1`
    (ekran görüntülerini yeniler, INDD'de görselleri değiştirir; **Revizyon notları** katmanına dokunmaz)
-5. Önizleme: `python -m http.server 8765 -d site` → http://127.0.0.1:8765
-6. Git commit
+5. Önizleme: `python -m http.server 8765 -d site` → http://127.0.0.1:8765 (yalnızca bu bilgisayarda açılır)
+6. Paylaşım PDF'i: `_araclar/pdf_onizleme.jsx` (InDesign) → `SDM Web Sitesi Önizleme <tarih>.pdf`
+   (Revizyon notları katmanı PDF'e girmez). Sonraki aşama: şifreli, arama motorlarına kapalı test adresi.
+7. Git commit
 
 Kullanıcı revizyonlarını INDD çalışma dökümanında "Revizyon notları" katmanına işaretleyebilir
 ya da `SDM Ana Sayfa.indd` gibi kendi tasarım dosyasında yapıp gösterebilir.
