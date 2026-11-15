@@ -4,146 +4,124 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sultanbeyli Düşünce Merkezi</title>
-<meta name="description" content="Sultanbeyli Düşünce Merkezi; konferans, seminer ve yayınlarıyla düşünce hayatına katkı sunan Sultanbeyli Belediyesi kurumudur. Uluslararası hakemli İnşa dergisinin yayıncısıdır.">
+<meta name="description" content="Dr. İsmail Niyazi Kurtulmuş Sultanbeyli Düşünce Merkezi; konferans, seminer, okuma grupları ve yayınlarıyla düşünce hayatına katkı sunan Sultanbeyli Belediyesi kurumudur. Uluslararası hakemli İnşa dergisinin yayıncısıdır.">
 <meta name="theme-color" content="#104076">
 <link rel="icon" href="assets/img/sdm-amblem.svg" type="image/svg+xml">
-<!-- Adobe Fonts kiti hazır olduğunda (Minion Pro + Acumin Pro) buraya eklenecek:
-<link rel="stylesheet" href="https://use.typekit.net/XXXXXXX.css"> -->
+<!-- Adobe Fonts kiti (Adobe Aldine / Acumin Pro) hazır olduğunda buraya eklenecek -->
 <link rel="preload" href="assets/fonts/crimson-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+<!-- Bu dosya _araclar/olustur.py ile üretilir; düzenlemeyi _kaynak/ altında yapın. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.9 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></symbol>
+</svg>
 <a class="atla" href="#icerik">İçeriğe geç</a>
 
 <div class="serit">
   <div class="kap">
     <span>Bir <a href="https://www.sultanbeyli.bel.tr" rel="noopener">Sultanbeyli Belediyesi</a> kurumudur</span>
     <div class="serit-sag">
-      <a href="iletisim.html">İletişim</a>
+      <a href="hakkimizda.html#mekan">İletişim</a>
       <div class="dil"><a href="index.html" aria-current="true">TR</a> · <a href="#" lang="en">EN</a></div>
     </div>
   </div>
 </div>
 
-<header class="baslik">
-  <div class="kap">
-    <a class="logo" href="index.html"><img src="assets/img/sdm-logo-yatay.svg" alt="Sultanbeyli Düşünce Merkezi" width="212" height="82"></a>
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="logo" href="index.html"><img src="assets/img/sdm-logo-yatay.svg" alt="Dr. İsmail Niyazi Kurtulmuş Sultanbeyli Düşünce Merkezi" width="505" height="196"></a>
     <button class="menu-dugme" aria-expanded="false" aria-controls="ana-menu"><span class="gizli">Menü</span><span></span><span></span><span></span></button>
-    <nav class="menu" id="ana-menu" aria-label="Ana menü">
-      <ul>
-        <li><a href="hakkimizda.html">Hakkımızda</a></li>
-        <li><a href="etkinlikler.html">Etkinlikler</a></li>
-        <li><a href="yayinlar.html">Yayınlar</a></li>
-        <li><a href="insa.html">İnşa Dergisi</a></li>
-        <li><a href="haberler.html">Haberler</a></li>
-        <li><a href="galeri.html">Galeri</a></li>
-        <li><a href="iletisim.html">İletişim</a></li>
-      </ul>
-    </nav>
   </div>
 </header>
 
+<nav class="ana-nav" id="ana-menu" aria-label="Ana menü">
+  <div class="kap ana-nav-ic">
+    <a class="nav-amblem" href="index.html" tabindex="-1" aria-hidden="true"><img src="assets/img/sdm-amblem.svg" alt="" width="40" height="40"></a>
+    <ul class="menu">
+      <li class="acilir">
+        <a href="hakkimizda.html" data-sayfa="hakkimizda">Hakkımızda</a>
+        <button class="acilir-dugme" aria-expanded="false" aria-controls="alt-hakkimizda"><span class="gizli">Hakkımızda alt menüsünü aç</span></button>
+        <ul class="alt-menu" id="alt-hakkimizda">
+          <li><a href="hakkimizda.html#biz-kimiz">Biz Kimiz?</a></li>
+          <li><a href="ismail-niyazi-kurtulmus.html" data-sayfa="kurtulmus">Dr. İsmail Niyazi Kurtulmuş Kimdir?</a></li>
+          <li><a href="hakkimizda.html#amaclar">Amaçlar, Hedefler</a></li>
+          <li><a href="hakkimizda.html#baskanin-mesaji">Başkan’ın Mesajı</a></li>
+          <li><a href="hakkimizda.html#mekan">Mekân ve Konum</a></li>
+          <li><a href="hakkimizda.html#calisma-alanlari">Çalışma Alanları</a></li>
+        </ul>
+      </li>
+      <li><a href="etkinlikler.html" data-sayfa="etkinlikler">Etkinlikler</a></li>
+      <li><a href="yayinlar.html" data-sayfa="yayinlar">Yayınlar</a></li>
+      <li><a href="insa.html" data-sayfa="insa">İnşa Dergisi</a></li>
+      <li><a href="haberler.html" data-sayfa="haberler">Haberler</a></li>
+      <li><a href="galeri.html" data-sayfa="galeri">Galeri</a></li>
+      <li><a href="hakkimizda.html#mekan" data-sayfa="iletisim">İletişim</a></li>
+    </ul>
+    <div class="nav-sosyal">
+      <a href="https://www.youtube.com/@sultanbeylidm" aria-label="YouTube" rel="noopener"><svg><use href="#i-youtube"/></svg></a>
+      <a href="https://www.instagram.com/sultanbeylidm" aria-label="Instagram" rel="noopener"><svg><use href="#i-instagram"/></svg></a>
+      <a href="https://x.com/sultanbeylidm" aria-label="X" rel="noopener"><svg><use href="#i-x"/></svg></a>
+    </div>
+  </div>
+</nav>
+
 <main id="icerik">
 
-  <!-- Giriş -->
-  <section class="giris">
-    <img class="desen" src="assets/img/sdm-amblem.svg" alt="" aria-hidden="true">
-    <div class="kap">
-      <div>
-        <p class="ust-etiket">sultanbeyli düşünce merkezi</p>
-        <h1>Köklerden beslenen,<br><em>geleceği düşünen</em> bir merkez</h1>
-        <p class="ozet">Konferanslar, seminerler, okuma grupları ve yayınlarla ilim ve düşünce hayatına katkı sunuyor; Sultanbeyli’yi fikir üreten bir şehir hâline getirmek için çalışıyoruz.</p>
-        <div class="eylem">
-          <a class="dugme dugme--dolu ok" href="etkinlikler.html">Etkinlik takvimi</a>
-          <a class="dugme dugme--cizgi" href="hakkimizda.html">Merkezi tanıyın</a>
-        </div>
-      </div>
-      <div class="giris-gorsel">
-        <figure>
-          <img src="assets/img/kitap.jpg" alt="Açık bir el yazması kitabı tutan el; klasik yağlıboya resimden ayrıntı" width="807" height="706">
-        </figure>
-        <img class="amblem" src="assets/img/sdm-amblem.svg" alt="" aria-hidden="true">
-      </div>
+  <!-- Vitrin: minyatür (INDD 1440×669) -->
+  <figure class="vitrin">
+    <img src="assets/img/eser/minyatur-meclis.jpg" srcset="assets/img/eser/minyatur-meclis-1200.jpg 1200w, assets/img/eser/minyatur-meclis.jpg 2400w" sizes="100vw" alt="Bir hocanın etrafında kitap okuyan öğrencileri gösteren minyatür; ders meclisi sahnesi" width="2400" height="1113">
+  </figure>
+
+  <!-- Öne çıkan yazı -->
+  <section class="one-cikan" aria-labelledby="oc-bas">
+    <div class="kap kap--dar">
+      <p class="etiket"><a href="insa.html#son-sayi">İnşa · Sayı 3 · Ekim 2026</a></p>
+      <h2 id="oc-bas"><a href="https://doi.org/10.5281/zenodo.23533150" rel="noopener"><span class="oc-ust">Erdemli Şehrin İlk Başkanı (er-Reîsü’l-Evvel)</span> Nomos’tan Nevâmîs’e Bir Siyasî Kavramın Alımlanışı</a></h2>
+      <p class="oc-yazar">Salih Doğu</p>
+      <p class="oc-ozet">Fârâbî’nin erdemli şehir (el-medînetü’l-fâzıla) tasavvurunun merkezinde yer alan er-reîsü’l-evvel (ilk başkan) terimini, Grek siyaset terminolojisinin Arapçaya intikali üzerinden yeniden okumayı amaçlamaktadır. Şehri kuran ve ona yasa vazeden figürün adlandırılması, İslam düşüncesinde şehir kavramının teşekkülüyle iç içedir. Söz konusu terimin filozof, peygamber ve yasa koyucuyu tek bir figürde birleştirdiği hususu literatürde bilinmektedir.</p>
     </div>
   </section>
 
-  <!-- Etkinlikler -->
-  <section class="bolum" aria-labelledby="etk-bas">
-    <div class="kap">
-      <div class="bolum-bas">
-        <div>
-          <p class="etiket">Takvim</p>
-          <h2 id="etk-bas">Yaklaşan etkinlikler</h2>
-        </div>
-        <a class="bag" href="etkinlikler.html">Tüm etkinlikler →</a>
-      </div>
-      <div class="etkinlikler">
-        <a class="etkinlik" href="etkinlikler.html">
-          <div class="etkinlik-tarih"><span class="gun">18</span><span class="ay">Kasım 2026<br>Çarşamba · 19.00</span></div>
-          <div class="etkinlik-govde">
-            <span class="tur">Konferans</span>
-            <h3>Şehir, Hafıza ve Medeniyet</h3>
-            <p>Şehrin fiziki dokusu ile kolektif hafıza arasındaki ilişki üzerine bir akşam.</p>
-            <span class="yer">Konferans Salonu</span>
-          </div>
+  <!-- Üç kart -->
+  <section class="kartlar-alan" aria-label="İnşa dergisinden yazılar">
+    <div class="kap kap--dar">
+      <div class="kartlar">
+        <a class="kart" href="https://doi.org/10.5281/zenodo.23533267" rel="noopener">
+          <figure><img src="assets/img/eser/matara.jpg" alt="" width="720" height="906" loading="lazy"></figure>
+          <p class="etiket">Şehir</p>
+          <h3>Yahya Kemal ve Hikmet Onat’ın İstanbul’u Üzerine Fenomenolojik Bir Okuma</h3>
+          <p class="kart-yazar">Serra Nur Mete</p>
         </a>
-        <a class="etkinlik" href="etkinlikler.html">
-          <div class="etkinlik-tarih"><span class="gun">26</span><span class="ay">Kasım 2026<br>Perşembe · 14.00</span></div>
-          <div class="etkinlik-govde">
-            <span class="tur">Seminer</span>
-            <h3>Klasik Metin Okumaları: Mukaddime</h3>
-            <p>İbn Haldun’un eserini yakın okuma yöntemiyle ele alan altı haftalık seminerin ilk oturumu.</p>
-            <span class="yer">Seminer Odası</span>
-          </div>
+        <a class="kart" href="https://doi.org/10.5281/zenodo.23533305" rel="noopener">
+          <figure><img src="assets/img/eser/kilim.jpg" alt="" width="720" height="910" loading="lazy"></figure>
+          <p class="etiket">Medeniyet</p>
+          <h3>Ökten’in Medeniyet Tasavvuru’na Göre Yeni Bir Kuramsal Şehircilik Yaklaşımı</h3>
+          <p class="kart-yazar">Ayşe Karakaş</p>
         </a>
-        <a class="etkinlik" href="etkinlikler.html">
-          <div class="etkinlik-tarih"><span class="gun">04</span><span class="ay">Aralık 2026<br>Cuma · 10.00</span></div>
-          <div class="etkinlik-govde">
-            <span class="tur">Sempozyum</span>
-            <h3>Gelenek ve Modernlik Arasında Düşünce</h3>
-            <p>Yurt içinden ve yurt dışından akademisyenlerin katılımıyla iki günlük sempozyum.</p>
-            <span class="yer">Kültür Merkezi</span>
-          </div>
+        <a class="kart" href="https://doi.org/10.5281/zenodo.23533349" rel="noopener">
+          <figure><img src="assets/img/eser/plaket.jpg" alt="" width="720" height="909" loading="lazy"></figure>
+          <p class="etiket">Mimari</p>
+          <h3>Nuruosmaniye ve Rüstem Paşa Külliyeleri: Estetik Algının Karşılaştırılması</h3>
+          <p class="kart-yazar">Ayşe Kapucu Yavuz, Aynur Atmaca Can</p>
         </a>
       </div>
+      <p class="gorsel-kunye">Görseller: The David Collection, Kopenhag (minyatür, plaket) · British Museum (matara) · The Metropolitan Museum of Art (kilim)</p>
     </div>
   </section>
 
-  <!-- İnşa dergisi -->
-  <section class="insa" aria-labelledby="insa-bas">
-    <img class="desen" src="assets/img/sdm-amblem.svg" alt="" aria-hidden="true">
-    <div class="kap">
-      <a class="kapak-gorsel" href="insa.html"><img src="assets/img/insa-3-kapak.jpg" alt="İnşa dergisi 3. sayı kapağı, Ekim 2026" width="800" height="1185" loading="lazy"></a>
-      <div>
-        <p class="ust-etiket">yayınlarımız</p>
-        <h2 id="insa-bas">İnşa Dergisi</h2>
-        <p class="insa-alt">İnsan ve Şehir Araştırmaları Dergisi<br><span>Journal of Human and Urban Studies</span></p>
-        <p>Nisan ve Ekim aylarında, altı ayda bir yayımlanan uluslararası hakemli dergimizin üçüncü sayısı çıktı. Bu sayıda Fârâbî’nin erdemli şehrinden Yahya Kemal’in İstanbul’una, Nuruosmaniye ile Rüstem Paşa külliyelerinden Dr. Sinan Genim’le mekânsal hafızaya uzanan yazılar var.</p>
-        <dl class="insa-bilgi">
-          <div><dt>Son sayı</dt><dd>Sayı 3 · Ekim 2026</dd></div>
-          <div><dt>Periyot</dt><dd>Altı ayda bir</dd></div>
-          <div><dt>ISSN / e-ISSN</dt><dd>3023-5340 / 3023-6495</dd></div>
-        </dl>
-        <div class="eylem">
-          <a class="dugme dugme--sari ok" href="insa.html">Son sayıyı incele</a>
-          <a class="dugme dugme--cizgi" href="insa.html#gonderim">Yazı gönderimi</a>
-          <a class="dugme dugme--cizgi" href="insa.html#arsiv">Arşiv</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Logonun hikâyesi -->
-  <section class="bolum hikaye-alan hikaye" aria-label="Logonun hikâyesi">
-    <div class="kap">
-      <img class="hikaye-cicek" src="assets/img/sdm-cicek.svg" alt="Stilize İstanbulensis çiçeği">
-      <div>
-        <p class="etiket">Logonun hikâyesi</p>
-        <blockquote>
-          <p>Aydos Ormanı’nda açan endemik İstanbulensis çiçeği merkezde; etrafında aklın, sistemli düşüncenin ve köklerin geometrisi.</p>
-        </blockquote>
-        <div class="imza"><span>İstanbulensis / <i>Crocus olivieri</i> subsp.</span><a class="bag" href="hakkimizda.html#logo">Hikâyenin tamamı →</a></div>
-      </div>
+  <!-- Mekân bandı -->
+  <section class="mekan-bant" aria-labelledby="mb-bas">
+    <figure class="mekan-bant-gorsel">
+      <img src="assets/img/foto/cephe-kemer.jpg" srcset="assets/img/foto/cephe-kemer-1200.jpg 1200w, assets/img/foto/cephe-kemer.jpg 2400w" sizes="(max-width:860px) 100vw, 60vw" alt="Düşünce Merkezi’nin yeşil metal kemerli cam cephesi; içeride toplantı salonu ve kütüphane" width="2400" height="1350" loading="lazy">
+    </figure>
+    <div class="mekan-bant-metin">
+      <p class="ust-etiket">mekân</p>
+      <h2 id="mb-bas">Aydos Ormanı’nda bir düşünce evi</h2>
+      <p>Çam ağaçlarının arasında, kemerli cam cephesiyle ormana açılan salonumuz; seminerlere, okuma gruplarına ve uzun sohbetlere ev sahipliği yapıyor.</p>
+      <a class="dugme dugme--sari ok" href="hakkimizda.html#mekan">Mekânı tanıyın</a>
     </div>
   </section>
 
@@ -160,16 +138,16 @@
       <div class="iki-sutun">
         <div>
           <a class="haber" href="haberler.html">
-            <div class="haber-gorsel"><img src="assets/img/kalem.jpg" alt="" loading="lazy" width="805" height="706"></div>
+            <div class="haber-gorsel"><img src="assets/img/foto/tabela-800.jpg" alt="" loading="lazy" width="800" height="450"></div>
+            <div><p class="etiket">Kasım 2026</p><h3>Merkezimiz Dr. İsmail Niyazi Kurtulmuş’un adını taşıyor</h3><p>İlim Yayma Cemiyeti’nin fedakâr hekimi Dr. İsmail Niyazi Kurtulmuş’un hatırası Aydos’ta yaşayacak.</p></div>
+          </a>
+          <a class="haber" href="haberler.html">
+            <div class="haber-gorsel"><img src="assets/img/insa-3-kapak.jpg" alt="" loading="lazy" width="800" height="1185"></div>
             <div><p class="etiket">Ekim 2026</p><h3>İnşa dergisinin üçüncü sayısı okurlarla buluştu</h3><p>Ekim 2026 sayısında dört makale, bir söyleşi, arşivden bir belge ve iki kitap değerlendirmesi yer alıyor.</p></div>
           </a>
           <a class="haber" href="haberler.html">
-            <div class="haber-gorsel"><img src="assets/img/kitap.jpg" alt="" loading="lazy" width="807" height="706"></div>
+            <div class="haber-gorsel"><img src="assets/img/foto/okuma-kosesi-800.jpg" alt="" loading="lazy" width="800" height="450"></div>
             <div><p class="etiket">15 Ekim 2026</p><h3>Güz dönemi okuma grupları başlıyor</h3><p>Başvurular merkezimizin iletişim sayfası üzerinden alınmaktadır.</p></div>
-          </a>
-          <a class="haber" href="haberler.html">
-            <div class="haber-gorsel"><img src="assets/img/kalem.jpg" alt="" loading="lazy" width="805" height="706"></div>
-            <div><p class="etiket">2 Ekim 2026</p><h3>Sultanbeyli Düşünce Merkezi’nin yeni kimliği tanıtıldı</h3><p>Logonun merkezinde Aydos Ormanı’na özgü İstanbulensis çiçeği yer alıyor.</p></div>
           </a>
         </div>
         <aside>
@@ -208,16 +186,16 @@
     <div class="alt-izgara">
       <div>
         <img class="alt-logo" src="assets/img/sdm-logo-yatay-beyaz.svg" alt="Sultanbeyli Düşünce Merkezi" width="230" height="89">
-        <p>Sultanbeyli Belediyesi bünyesinde ilim, kültür ve düşünce hayatına katkı sunar.</p>
+        <p>Dr. İsmail Niyazi Kurtulmuş Sultanbeyli Düşünce Merkezi, Sultanbeyli Belediyesi bünyesinde ilim, kültür ve düşünce hayatına katkı sunar.</p>
         <div class="sosyal">
-          <a href="https://www.instagram.com/sultanbeylidm" aria-label="Instagram: sultanbeylidm" rel="noopener">IG</a>
-          <a href="https://x.com/sultanbeylidm" aria-label="X: sultanbeylidm" rel="noopener">X</a>
-          <a href="https://www.youtube.com/@sultanbeylidm" aria-label="YouTube: sultanbeylidm" rel="noopener">YT</a>
+          <a href="https://www.instagram.com/sultanbeylidm" aria-label="Instagram" rel="noopener"><svg><use href="#i-instagram"/></svg></a>
+          <a href="https://x.com/sultanbeylidm" aria-label="X" rel="noopener"><svg><use href="#i-x"/></svg></a>
+          <a href="https://www.youtube.com/@sultanbeylidm" aria-label="YouTube" rel="noopener"><svg><use href="#i-youtube"/></svg></a>
         </div>
       </div>
       <div>
         <h4>Merkez</h4>
-        <ul><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="hakkimizda.html#logo">Logonun hikâyesi</a></li><li><a href="galeri.html">Galeri</a></li><li><a href="iletisim.html">İletişim</a></li></ul>
+        <ul><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="ismail-niyazi-kurtulmus.html">Dr. İsmail Niyazi Kurtulmuş</a></li><li><a href="hakkimizda.html#logo">Logonun hikâyesi</a></li><li><a href="hakkimizda.html#mekan">Mekân ve Konum</a></li></ul>
       </div>
       <div>
         <h4>Program</h4>

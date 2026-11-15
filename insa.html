@@ -4,44 +4,69 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>İnşa Dergisi · Sultanbeyli Düşünce Merkezi</title>
-<meta name="description" content="İnşa: İnsan ve Şehir Araştırmaları Dergisi. Sultanbeyli Düşünce Merkezi tarafından altı ayda bir yayımlanan uluslararası hakemli dergi. ISSN 3023-5340, e-ISSN 3023-6495.">
+<meta name="description" content="İnşa: İnsan ve Şehir Araştırmaları Dergisi. Sultanbeyli Düşünce Merkezi tarafından Nisan ve Ekim aylarında yayımlanan uluslararası hakemli dergi.">
 <meta name="theme-color" content="#104076">
 <link rel="icon" href="assets/img/sdm-amblem.svg" type="image/svg+xml">
-<!-- Adobe Fonts kiti hazır olduğunda (Minion Pro + Acumin Pro) buraya eklenecek:
-<link rel="stylesheet" href="https://use.typekit.net/XXXXXXX.css"> -->
+<!-- Adobe Fonts kiti (Adobe Aldine / Acumin Pro) hazır olduğunda buraya eklenecek -->
 <link rel="preload" href="assets/fonts/crimson-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+<!-- Bu dosya _araclar/olustur.py ile üretilir; düzenlemeyi _kaynak/ altında yapın. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.9 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></symbol>
+</svg>
 <a class="atla" href="#icerik">İçeriğe geç</a>
 
 <div class="serit">
   <div class="kap">
     <span>Bir <a href="https://www.sultanbeyli.bel.tr" rel="noopener">Sultanbeyli Belediyesi</a> kurumudur</span>
     <div class="serit-sag">
-      <a href="iletisim.html">İletişim</a>
+      <a href="hakkimizda.html#mekan">İletişim</a>
       <div class="dil"><a href="index.html" aria-current="true">TR</a> · <a href="#" lang="en">EN</a></div>
     </div>
   </div>
 </div>
 
-<header class="baslik">
-  <div class="kap">
-    <a class="logo" href="index.html"><img src="assets/img/sdm-logo-yatay.svg" alt="Sultanbeyli Düşünce Merkezi" width="212" height="82"></a>
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="logo" href="index.html"><img src="assets/img/sdm-logo-yatay.svg" alt="Dr. İsmail Niyazi Kurtulmuş Sultanbeyli Düşünce Merkezi" width="505" height="196"></a>
     <button class="menu-dugme" aria-expanded="false" aria-controls="ana-menu"><span class="gizli">Menü</span><span></span><span></span><span></span></button>
-    <nav class="menu" id="ana-menu" aria-label="Ana menü">
-      <ul>
-        <li><a href="hakkimizda.html">Hakkımızda</a></li>
-        <li><a href="etkinlikler.html">Etkinlikler</a></li>
-        <li><a href="yayinlar.html">Yayınlar</a></li>
-        <li><a href="insa.html" aria-current="page">İnşa Dergisi</a></li>
-        <li><a href="haberler.html">Haberler</a></li>
-        <li><a href="galeri.html">Galeri</a></li>
-        <li><a href="iletisim.html">İletişim</a></li>
-      </ul>
-    </nav>
   </div>
 </header>
+
+<nav class="ana-nav" id="ana-menu" aria-label="Ana menü">
+  <div class="kap ana-nav-ic">
+    <a class="nav-amblem" href="index.html" tabindex="-1" aria-hidden="true"><img src="assets/img/sdm-amblem.svg" alt="" width="40" height="40"></a>
+    <ul class="menu">
+      <li class="acilir">
+        <a href="hakkimizda.html" data-sayfa="hakkimizda">Hakkımızda</a>
+        <button class="acilir-dugme" aria-expanded="false" aria-controls="alt-hakkimizda"><span class="gizli">Hakkımızda alt menüsünü aç</span></button>
+        <ul class="alt-menu" id="alt-hakkimizda">
+          <li><a href="hakkimizda.html#biz-kimiz">Biz Kimiz?</a></li>
+          <li><a href="ismail-niyazi-kurtulmus.html" data-sayfa="kurtulmus">Dr. İsmail Niyazi Kurtulmuş Kimdir?</a></li>
+          <li><a href="hakkimizda.html#amaclar">Amaçlar, Hedefler</a></li>
+          <li><a href="hakkimizda.html#baskanin-mesaji">Başkan’ın Mesajı</a></li>
+          <li><a href="hakkimizda.html#mekan">Mekân ve Konum</a></li>
+          <li><a href="hakkimizda.html#calisma-alanlari">Çalışma Alanları</a></li>
+        </ul>
+      </li>
+      <li><a href="etkinlikler.html" data-sayfa="etkinlikler">Etkinlikler</a></li>
+      <li><a href="yayinlar.html" data-sayfa="yayinlar">Yayınlar</a></li>
+      <li><a href="insa.html" data-sayfa="insa" aria-current="page">İnşa Dergisi</a></li>
+      <li><a href="haberler.html" data-sayfa="haberler">Haberler</a></li>
+      <li><a href="galeri.html" data-sayfa="galeri">Galeri</a></li>
+      <li><a href="hakkimizda.html#mekan" data-sayfa="iletisim">İletişim</a></li>
+    </ul>
+    <div class="nav-sosyal">
+      <a href="https://www.youtube.com/@sultanbeylidm" aria-label="YouTube" rel="noopener"><svg><use href="#i-youtube"/></svg></a>
+      <a href="https://www.instagram.com/sultanbeylidm" aria-label="Instagram" rel="noopener"><svg><use href="#i-instagram"/></svg></a>
+      <a href="https://x.com/sultanbeylidm" aria-label="X" rel="noopener"><svg><use href="#i-x"/></svg></a>
+    </div>
+  </div>
+</nav>
 
 <main id="icerik">
 
@@ -248,22 +273,21 @@
 
 </main>
 
-
 <footer class="alt">
   <div class="kap">
     <div class="alt-izgara">
       <div>
         <img class="alt-logo" src="assets/img/sdm-logo-yatay-beyaz.svg" alt="Sultanbeyli Düşünce Merkezi" width="230" height="89">
-        <p>Sultanbeyli Belediyesi bünyesinde ilim, kültür ve düşünce hayatına katkı sunar.</p>
+        <p>Dr. İsmail Niyazi Kurtulmuş Sultanbeyli Düşünce Merkezi, Sultanbeyli Belediyesi bünyesinde ilim, kültür ve düşünce hayatına katkı sunar.</p>
         <div class="sosyal">
-          <a href="https://www.instagram.com/sultanbeylidm" aria-label="Instagram: sultanbeylidm" rel="noopener">IG</a>
-          <a href="https://x.com/sultanbeylidm" aria-label="X: sultanbeylidm" rel="noopener">X</a>
-          <a href="https://www.youtube.com/@sultanbeylidm" aria-label="YouTube: sultanbeylidm" rel="noopener">YT</a>
+          <a href="https://www.instagram.com/sultanbeylidm" aria-label="Instagram" rel="noopener"><svg><use href="#i-instagram"/></svg></a>
+          <a href="https://x.com/sultanbeylidm" aria-label="X" rel="noopener"><svg><use href="#i-x"/></svg></a>
+          <a href="https://www.youtube.com/@sultanbeylidm" aria-label="YouTube" rel="noopener"><svg><use href="#i-youtube"/></svg></a>
         </div>
       </div>
       <div>
         <h4>Merkez</h4>
-        <ul><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="hakkimizda.html#logo">Logonun hikâyesi</a></li><li><a href="galeri.html">Galeri</a></li><li><a href="iletisim.html">İletişim</a></li></ul>
+        <ul><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="ismail-niyazi-kurtulmus.html">Dr. İsmail Niyazi Kurtulmuş</a></li><li><a href="hakkimizda.html#logo">Logonun hikâyesi</a></li><li><a href="hakkimizda.html#mekan">Mekân ve Konum</a></li></ul>
       </div>
       <div>
         <h4>Program</h4>

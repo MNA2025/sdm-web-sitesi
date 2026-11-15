@@ -1,46 +1,87 @@
-# Sultanbeyli Düşünce Merkezi — Web Sitesi
+# Dr. İsmail Niyazi Kurtulmuş Sultanbeyli Düşünce Merkezi — Web Sitesi
 
-Sultanbeyli Belediyesi bünyesindeki Sultanbeyli Düşünce Merkezi (SDM) için kurumsal web sitesi.
+Sultanbeyli Belediyesi bünyesindeki Düşünce Merkezi (SDM) için kurumsal web sitesi.
 Hedef: tasarımı tamamlamak, tüm sayfaları gerçek içerikle üretmek ve yayına almak.
 
-## Konum ve sürüm takibi
+## Çalışma düzeni
 
-- Site kökü: bu klasör (`site/`). Statik HTML + CSS + az JS; derleme adımı yok.
-- Sürüm takibi: bu klasörde Git deposu. Her revizyon ayrı commit olarak kaydedilir.
-- Üst klasörde (`2026-11-05 WEB Sitesi/`): ekran önizlemeleri, `SDM Ana Sayfa.indd`,
-  `Fatma Nur'a gönder/` (PSD + PNG çıktıları), `Logo ve kimlik/`, `Web varlıkları/`
-  ve belediyenin mevcut SDM sayfasının kayıtlı kopyası (referans).
+```
+2026-11-05 WEB Sitesi/
+├─ SDM Ana Sayfa.indd            Kullanıcının tasarım kökü (2026-11-06) — ana sayfa bu düzende
+├─ Çalışma Dökümanı/
+│  ├─ SDM Web Çalışma Dökümanı.indd   Her web sayfası bir InDesign sayfası (1440 px = 1440 pt)
+│  └─ ekran/                    Tam boy ekran görüntüleri (otomatik)
+└─ site/                        Yayına gidecek site (Git deposu)
+   ├─ _kaynak/parcalar/         ust.html (baş, menü) · alt.html (alt bilgi) — tek yerden
+   ├─ _kaynak/sayfalar/         Sayfa gövdeleri; ilk satırda künye yorumu
+   ├─ _araclar/                 olustur.py · gorseller.ps1 · ekran.ps1 · calisma_dokumani.ps1/.jsx
+   ├─ assets/                   css, js, fonts, img (foto/, eser/, kurtulmus/)
+   └─ *.html                    ÜRETİLMİŞ sayfalar — elle düzenlenmez
+```
+
+`_kaynak/` ve `_araclar/` yayına yüklenmez.
+
+### Revizyon döngüsü
+
+1. Metin/düzen değişikliği → `_kaynak/` altında; stil → `assets/css/style.css`
+2. `python _araclar/olustur.py` → kökteki sayfalar üretilir
+3. Görsel seçimi değiştiyse → `powershell -File _araclar/gorseller.ps1`
+4. Çalışma dökümanını tazele → yerel sunucu açıkken `powershell -File _araclar/calisma_dokumani.ps1`
+   (ekran görüntülerini yeniler, INDD'de görselleri değiştirir; **Revizyon notları** katmanına dokunmaz)
+5. Önizleme: `python -m http.server 8765 -d site` → http://127.0.0.1:8765
+6. Git commit
+
+Kullanıcı revizyonlarını INDD çalışma dökümanında "Revizyon notları" katmanına işaretleyebilir
+ya da `SDM Ana Sayfa.indd` gibi kendi tasarım dosyasında yapıp gösterebilir.
 
 ## Kimlik
 
-- Renkler (logo PDF'inden): lacivert `#104076`, koyu `#0b2d54`, gece `#081f3b`,
-  sarı `#f9a720`, kâğıt `#faf7f1` / `#f2ede3`.
-- Yazı tipleri: Minion Pro + Acumin Pro (Adobe Fonts kiti henüz eklenmedi);
-  geçici olarak yerel Crimson Pro + Archivo.
-- Logo: İstanbulensis (Crocus olivieri) çiçeği merkezli amblem; yatay logo (lacivert / beyaz).
+- Renkler (logo PDF'inden): lacivert `#104076` (PANTONE 295 C), koyu `#0b2d54`, gece `#081f3b`,
+  sarı `#f9a720` (PANTONE 137 C), kâğıt `#faf7f1` / `#f2ede3`.
+- Yazı: INDD'de metin Adobe Aldine, logo yazısı IvyPresto Display. Web'de Adobe Fonts kiti
+  eklenene kadar Crimson Pro + Archivo (yerel). **Adobe Aldine'in web kitinde olup olmadığı kontrol edilecek.**
+- Logo: İstanbulensis (Crocus olivieri) merkezli amblem; yatay logo (lacivert / beyaz).
 
 ## Sayfa durumu
 
 | Sayfa | Dosya | Durum |
 |---|---|---|
-| Ana sayfa (A) | `index.html` | HTML hazır (5 Kas 2026) |
-| Ana sayfa (B, alternatif) | `index-alternatif.html` | HTML hazır; giriş bölümünde dergi kapağı |
-| Ana sayfa (C) | `SDM ana sayfa 3.png` / PSD / INDD | Yalnızca tasarım, HTML'e aktarılmadı: ortalanmış büyük logo, altında menü + sosyal ikonlar, tam genişlik minyatür görsel, öne çıkan makale, 3'lü kart |
-| İnşa Dergisi | `insa.html` | HTML hazır: içindekiler (Sayı 3), dergi hakkında, kurullar, yazı gönderimi, arşiv |
-| Hakkımızda, Etkinlikler, Yayınlar, Haberler, Galeri, İletişim | — | Yapılmadı (menüde bağlantılı) |
-| EN sürüm, KVKK, Çerez Politikası | — | Yapılmadı |
+| Ana sayfa | `index.html` | INDD düzeni: ortalanmış logo, menü + sosyal ikonlar, minyatür vitrin, öne çıkan makale, 3 kart; + mekân bandı (Düşünce-Merkezi.png), haberler, bülten |
+| Hakkımızda | `hakkimizda.html` | Biz Kimiz? · Kurtulmuş özeti · Amaçlar, Hedefler · Başkan'ın Mesajı · Mekân ve Konum · Çalışma Alanları · Logonun Hikâyesi |
+| Dr. İsmail Niyazi Kurtulmuş Kimdir? | `ismail-niyazi-kurtulmus.html` | Hayatı, zaman çizelgesi, hatıralar, arşiv fotoğrafları ve diplomalar |
+| İnşa Dergisi | `insa.html` | Yeni başlık/menüye geçirildi; içerik aynı |
+| Etkinlikler, Yayınlar, Haberler, Galeri, EN, KVKK, Çerez | — | Yapılmadı (menüde bağlantılı) |
 
-## Eksik bilgiler / yer tutucular
+Menü: **Hakkımızda** açılır menüsü → Biz Kimiz? · Dr. İsmail Niyazi Kurtulmuş Kimdir? · Amaçlar, Hedefler ·
+Başkan'ın Mesajı · Mekân ve Konum · Çalışma Alanları. "İletişim" şimdilik Mekân ve Konum'a gider.
 
-- Telefon, kurumsal e-posta
-- Yayınlar listesindeki editör adları ("Ed. Yazar Adı")
-- Etkinlik ve haber içerikleri örnek metin
-- Sosyal medya hesap adları (`sultanbeylidm`) doğrulanmalı
-- Bülten formu bir servise bağlı değil
-- İnşa: dergi amaç ve kapsam metni, yazım kuralları; Sayı 1–2 kapak/tarihleri
+## Kaynaklar
+
+- Mekân fotoğrafları: `2026-11-11 Fotoğraflar` (Kasım 2026 çekimi; DSC/DJI). `Dusunce-Merkezi.png`
+  özellikle istendi → ana sayfa mekân bandı ve Hakkımızda vitrini.
+- Kurtulmuş: *Hatıradan Hafızaya* (İYC, 3 cilt) — `2025-01-31 İlim Yayma Hafıza Kitabı`
+  `MNA_İYC_Hatıradan Hafızaya_17-09-2026 Üç Cilt Tasnif.idml` metninden; ağırlıkla Numan Kurtulmuş
+  söyleşisi. Diplomalar: lise (İstanbul Erkek Lisesi, 1938; Ünye, R.1336=1920), İmam Hatip ikinci devre (1 Temmuz 1971).
+- Kitap dipnotu: **Kurtulmuş 68 kurucu arasında değil, yönetim kurulu üyesi** — sitede "kurucu" denmiyor.
+- Eserler (ana sayfa): David Collection (minyatür 94/2006 fol.130v, plaket), British Museum (matara), Met (kilim).
+
+## Teyit / onay bekleyenler
+
+- [ ] **Kurtulmuş'un vefat yeri ve yılı** (kitapta bulunamadı)
+- [ ] Kurtulmuş hatıralarındaki "revir doktoru" anlatıcısının adı; Necip Taylan atfının teyidi
+- [ ] Tıp tahsilinin yapıldığı fakülte (metinde "tıp doktoru, dahiliye mütehassısı")
+- [ ] Amaçlar/Hedefler, Çalışma Alanları metinleri — kurum onayı (taslak notu sayfada)
+- [ ] Başkan'ın Mesajı — Başkanlık onayı + Ali Tombaş fotoğrafı
+- [ ] Görsel hakları: David Collection görselleri izin gerektirir; British Museum CC BY-NC-SA; Met Open Access
+- [ ] Harita konumu (şimdilik "Aydos Kalesi, Sultanbeyli" araması) ve adres
+- [ ] Telefon, kurumsal e-posta; sosyal medya hesap adları (`sultanbeylidm`)
+- [ ] Bülten formu servisi; İnşa amaç ve kapsam metni; yayın listesindeki editör adları
 
 ## Revizyon günlüğü
 
 - 2026-11-05 — İlk HTML sürümü: ana sayfa (A, B), İnşa sayfası.
-- 2026-11-06 — Photoshop/InDesign'da ana sayfa C tasarımı (sayfa 3).
-- 2026-11-15 — Proje kaydı ve Git deposu oluşturuldu.
+- 2026-11-06 — Kullanıcı `SDM Ana Sayfa.indd` ile yeni ana sayfa düzenini tasarladı.
+- 2026-11-15 — Proje kaydı ve Git deposu.
+- 2026-11-15 — Ana sayfa INDD düzeninde yeniden kuruldu; şablon sistemi (`_kaynak/` + `olustur.py`);
+  Hakkımızda açılır menüsü ve sayfası; Dr. İsmail Niyazi Kurtulmuş Kimdir? sayfası; mekân fotoğrafları;
+  InDesign çalışma dökümanı ve araçları. Eski ana sayfa A/B: commit 5619b97.
