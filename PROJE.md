@@ -105,3 +105,4 @@ Başkan’ın Mesajı (→ baskan.html) · Mekân ve Konum · Çalışma Alanlar
   İnşa sayfası üç sayıyı kapsayacak şekilde genişletildi (kapaklar, içindekiler); menü ve alt bilgi bağlantıları; çalışma dökümanı 6 sayfa.
 - 2026-11-16 — İnşa PDF'leri: 3 tam sayı + 17 makale (1. ve 3. sayı) `assets/pdf/insa/`; `_araclar/pdfler.ps1`, `.gitignore`.
 - 2026-11-16 — Kurtulmuş sayfası koordinatör metniyle yeniden kuruldu (vefat 1986, tıp 1945, İYC yönetimi 1959–1976, vakıf kuruculukları, merkezin 24 Ekim 2026 açılışı); "Şehir Düşünce Merkezimizi" → "Düşünce Merkezimizi" düzeltildi.
+- 2026-11-16 — Ana sayfa haberleri: 24 Ekim 2026 açılış haberi (Kurtulmuş sayfasının miras bölümüne bağlı); İnşa haberi insa.html'e bağlandı.
