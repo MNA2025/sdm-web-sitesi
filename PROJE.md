@@ -51,7 +51,7 @@ ya da `SDM Ana Sayfa.indd` gibi kendi tasarım dosyasında yapıp gösterebilir.
 |---|---|---|
 | Ana sayfa | `index.html` | INDD düzeni: ortalanmış logo, menü + sosyal ikonlar, minyatür vitrin, öne çıkan makale, 3 kart; + mekân bandı (Düşünce-Merkezi.png), haberler, bülten |
 | Hakkımızda | `hakkimizda.html` | Biz Kimiz? · Kurtulmuş özeti · Amaçlar, Hedefler · Başkan'ın Mesajı · Mekân ve Konum · Çalışma Alanları · Logonun Hikâyesi |
-| Dr. İsmail Niyazi Kurtulmuş Kimdir? | `ismail-niyazi-kurtulmus.html` | Hayatı, zaman çizelgesi, hatıralar, arşiv fotoğrafları ve diplomalar |
+| Dr. İsmail Niyazi Kurtulmuş Kimdir? | `ismail-niyazi-kurtulmus.html` | Ana metin koordinatörden (2026-11-16): hayatı, gençlerin eğitimi, vakıf hizmetleri, "Bir ismin ardındaki miras". Kitaptan: zaman çizelgesi, hatıralar, "Fatih’te bir muayenehane", arşiv fotoğrafları |
 | Başkan’ın Mesajı | `baskan.html` | Ali Tombaş portresi (sultanbeyli.bel.tr); mesaj ve özgeçmiş **lorem ipsum yer tutucu** |
 | İhtisas Halkaları | `ihtisas-halkalari.html` | Koordinatör dokümanı (`SDM- WEB SİTESİ.docx`) metni; amblem üzerinde 6 halka şeması (SVG, tıklanır); katılım |
 | İnşa Dergisi | `insa.html` | 3 sayının kapakları + içindekiler (başlık, İng. başlık, yazar, kurum, sayfa, DOI); dergi hakkında, kurullar, gönderim |
@@ -78,9 +78,9 @@ Başkan’ın Mesajı (→ baskan.html) · Mekân ve Konum · Çalışma Alanlar
 
 ## Teyit / onay bekleyenler
 
-- [ ] **Kurtulmuş'un vefat yeri ve yılı** (kitapta bulunamadı)
+- [x] Kurtulmuş'un vefatı: 12 Ağustos 1986, Edirnekapı Şehitliği (koordinatör metni). Vefat yeri metinde yok.
 - [ ] Kurtulmuş hatıralarındaki "revir doktoru" anlatıcısının adı; Necip Taylan atfının teyidi
-- [ ] Tıp tahsilinin yapıldığı fakülte (metinde "tıp doktoru, dahiliye mütehassısı")
+- [x] Tıp: İstanbul Üniversitesi Tıp Fakültesi, 1945 (koordinatör metni)
 - [ ] Amaçlar/Hedefler, Çalışma Alanları metinleri — kurum onayı (taslak notu sayfada)
 - [ ] Başkan'ın Mesajı — Başkanlık onayı + Ali Tombaş fotoğrafı
 - [ ] Görsel hakları: David Collection görselleri izin gerektirir; British Museum CC BY-NC-SA; Met Open Access
@@ -104,3 +104,4 @@ Başkan’ın Mesajı (→ baskan.html) · Mekân ve Konum · Çalışma Alanlar
 - 2026-11-16 — Başkan’ın Mesajı sayfası (lorem ipsum + fotoğraf); İhtisas Halkaları sayfası (koordinatör metni, amblem şeması);
   İnşa sayfası üç sayıyı kapsayacak şekilde genişletildi (kapaklar, içindekiler); menü ve alt bilgi bağlantıları; çalışma dökümanı 6 sayfa.
 - 2026-11-16 — İnşa PDF'leri: 3 tam sayı + 17 makale (1. ve 3. sayı) `assets/pdf/insa/`; `_araclar/pdfler.ps1`, `.gitignore`.
+- 2026-11-16 — Kurtulmuş sayfası koordinatör metniyle yeniden kuruldu (vefat 1986, tıp 1945, İYC yönetimi 1959–1976, vakıf kuruculukları, merkezin 24 Ekim 2026 açılışı); "Şehir Düşünce Merkezimizi" → "Düşünce Merkezimizi" düzeltildi.

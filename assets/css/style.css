@@ -642,3 +642,19 @@ figcaption{font-family:var(--sans);font-size:.8125rem;color:var(--soluk);margin-
 .doi .pdf-bag::before{content:none}
 .doi .pdf-bag{border-bottom:1px solid var(--cizgi)}
 
+
+/* Kurtulmuş — koordinatör metni ve miras bölümü */
+.kisi-metin h3{font-size:clamp(1.5rem,2.4vw,1.9rem);margin:52px 0 16px;padding-top:24px;border-top:1px solid var(--cizgi)}
+.kisi-miras{background:var(--lacivert-koyu);color:#d4deeb}
+.kisi-miras-gorsel{margin:0}
+.kisi-miras-gorsel img{width:100%;aspect-ratio:16/6;min-height:240px;object-fit:cover}
+.kisi-miras-ic{display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(32px,6vw,96px);padding-block:clamp(56px,7vw,96px) 0}
+.kisi-miras .ust-etiket{color:var(--sari)}
+.kisi-miras h2{color:#fff;font-size:clamp(2.2rem,4vw,3.25rem);font-weight:400;margin-top:12px}
+.kisi-miras .hk-giris{color:#fff}
+.kisi-miras-metin p:not(.hk-giris){font-size:1.1875rem;max-width:36em}
+.kisi-miras-son{padding-block:clamp(40px,5vw,64px) clamp(56px,7vw,96px);max-width:880px;text-align:center}
+.kisi-miras-son p{font-size:1.25rem;font-style:italic}
+.kisi-miras-son .kisi-miras-vurgu{font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.3;color:#fff;margin:28px 0 36px}
+.kisi-miras-vurgu::before{content:"";display:block;width:56px;height:2px;background:var(--sari);margin:0 auto 28px}
+@media (max-width:860px){.kisi-miras-ic{grid-template-columns:1fr}}
