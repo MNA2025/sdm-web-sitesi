@@ -9,8 +9,8 @@
   var klasor = Folder(kok + "/Çalışma Dökümanı");
   var ekran = Folder(klasor + "/ekran");
   var hedef = File(klasor + "/SDM Web Çalışma Dökümanı.indd");
-  var sira = ["index", "hakkimizda", "ismail-niyazi-kurtulmus", "insa"];
-  var adlar = { "index": "Ana sayfa", "hakkimizda": "Hakkımızda", "ismail-niyazi-kurtulmus": "Dr. İsmail Niyazi Kurtulmuş Kimdir?", "insa": "İnşa Dergisi" };
+  var sira = ["index", "hakkimizda", "ismail-niyazi-kurtulmus", "baskan", "ihtisas-halkalari", "insa"];
+  var adlar = { "index": "Ana sayfa", "hakkimizda": "Hakkımızda", "ismail-niyazi-kurtulmus": "Dr. İsmail Niyazi Kurtulmuş Kimdir?", "baskan": "Başkan’ın Mesajı", "ihtisas-halkalari": "İhtisas Halkaları", "insa": "İnşa Dergisi" };
 
   // Sıralı liste + listede olmayan yeni sayfalar
   var dosyalar = ekran.getFiles("*-1440.png"), anahtarlar = [], i, j;
@@ -75,6 +75,8 @@
     et.contents = (adlar[ad] || ad) + "\r" + ad + ".html · " + tarih.getFullYear() + "-" + ("0" + (tarih.getMonth() + 1)).slice(-2) + "-" + ("0" + tarih.getDate()).slice(-2);
     et.texts[0].pointSize = 22;
   }
+  // Sayfaları menü sırasına diz (notlar sayfalarıyla birlikte taşınır)
+  for (i = 0; i < anahtarlar.length; i++) { var sy = sayfaBul(anahtarlar[i]); if (sy) sy.move(LocationOptions.AT_END); }
   siteK.locked = true;
   doc.layers.itemByName("Revizyon notları").locked = false;
   doc.save(hedef);

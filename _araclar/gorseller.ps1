@@ -14,7 +14,14 @@ $ida   = 'H:\İDA Package\4bs_MNA_İLEM_İslamDüşünceAtlası_1\4bs_MNA_İLEM_
 $iyc   = 'H:\MNA 2026\00 MNA 2026 İŞLER\2025-01-31 İlim Yayma Hafıza Kitabı'
 $iycA  = "$iyc\2026-03-24 EK Foto\Fotoğraf Arşivi 15 Eylül 2025"
 
+$web   = Split-Path $site -Parent   # .../2026-11-05 WEB Sitesi
 $liste = @(
+  # --- İhtisas Halkaları (koordinatör dokümanı "SDM- WEB SİTESİ.docx"; görselin alttaki yazısı kırpıldı) ---
+  @("$web\Web varlıkları\Koordinatör\ihtisas-halkalari-salon.png", 'foto/ihtisas-salon', @(1672,900), 'f:0,0,1,0.765'),
+  # --- Başkan (sultanbeyli.bel.tr) ---
+  @("$web\calismalar-hizlandi-haber-6-scaled.jpeg", 'baskan/portre',  @(1000,600), 'f:0.20,0.08,0.76,0.854'),
+  @("$web\ali-tombas-detay.jpeg",                   'baskan/bayrak',  @(1140),     ''),
+
   # --- Dr. İsmail Niyazi Kurtulmuş (Hatıradan Hafızaya, İYC arşivi / aile arşivi) ---
   @("$iyc\AI Restorasyonları\ismail niyazi kurtulmuş.png",           'kurtulmus/portre',       @(900),       'o:900:1233'),
   @("$iycA\Numan Kurtulmuş\ismail niyazi kurtulmuş 002.jpg",          'kurtulmus/dolmabahce',   @(1600,800),  ''),

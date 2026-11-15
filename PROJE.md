@@ -51,11 +51,14 @@ ya da `SDM Ana Sayfa.indd` gibi kendi tasarım dosyasında yapıp gösterebilir.
 | Ana sayfa | `index.html` | INDD düzeni: ortalanmış logo, menü + sosyal ikonlar, minyatür vitrin, öne çıkan makale, 3 kart; + mekân bandı (Düşünce-Merkezi.png), haberler, bülten |
 | Hakkımızda | `hakkimizda.html` | Biz Kimiz? · Kurtulmuş özeti · Amaçlar, Hedefler · Başkan'ın Mesajı · Mekân ve Konum · Çalışma Alanları · Logonun Hikâyesi |
 | Dr. İsmail Niyazi Kurtulmuş Kimdir? | `ismail-niyazi-kurtulmus.html` | Hayatı, zaman çizelgesi, hatıralar, arşiv fotoğrafları ve diplomalar |
-| İnşa Dergisi | `insa.html` | Yeni başlık/menüye geçirildi; içerik aynı |
+| Başkan’ın Mesajı | `baskan.html` | Ali Tombaş portresi (sultanbeyli.bel.tr); mesaj ve özgeçmiş **lorem ipsum yer tutucu** |
+| İhtisas Halkaları | `ihtisas-halkalari.html` | Koordinatör dokümanı (`SDM- WEB SİTESİ.docx`) metni; amblem üzerinde 6 halka şeması (SVG, tıklanır); katılım |
+| İnşa Dergisi | `insa.html` | 3 sayının kapakları + içindekiler (başlık, İng. başlık, yazar, kurum, sayfa, DOI); dergi hakkında, kurullar, gönderim |
 | Etkinlikler, Yayınlar, Haberler, Galeri, EN, KVKK, Çerez | — | Yapılmadı (menüde bağlantılı) |
 
 Menü: **Hakkımızda** açılır menüsü → Biz Kimiz? · Dr. İsmail Niyazi Kurtulmuş Kimdir? · Amaçlar, Hedefler ·
-Başkan'ın Mesajı · Mekân ve Konum · Çalışma Alanları. "İletişim" şimdilik Mekân ve Konum'a gider.
+Başkan’ın Mesajı (→ baskan.html) · Mekân ve Konum · Çalışma Alanları: İhtisas Halkaları (→ ihtisas-halkalari.html).
+"İletişim" şimdilik Mekân ve Konum'a gider. Hakkımızda sayfasındaki ilgili bölümler özet + bağlantı olarak kaldı.
 
 ## Kaynaklar
 
@@ -65,6 +68,11 @@ Başkan'ın Mesajı · Mekân ve Konum · Çalışma Alanları. "İletişim" şi
   `MNA_İYC_Hatıradan Hafızaya_17-09-2026 Üç Cilt Tasnif.idml` metninden; ağırlıkla Numan Kurtulmuş
   söyleşisi. Diplomalar: lise (İstanbul Erkek Lisesi, 1938; Ünye, R.1336=1920), İmam Hatip ikinci devre (1 Temmuz 1971).
 - Kitap dipnotu: **Kurtulmuş 68 kurucu arasında değil, yönetim kurulu üyesi** — sitede "kurucu" denmiyor.
+- İhtisas Halkaları: `SDM- WEB SİTESİ.docx` (koordinatör, 2026-11-15); görseller `Web varlıkları/Koordinatör/` altına çıkarıldı.
+  Salon görseli bir görselleştirme (temsilî) — altındaki gömülü yazı kırpıldı. Şema görseli yerine amblem SVG'si + HTML/SVG etiketler.
+- Başkan fotoğrafları: `ali-tombas-detay.jpeg`, `calismalar-hizlandi-haber-6-scaled.jpeg` (WEB Sitesi kökü; sultanbeyli.bel.tr).
+- İnşa 1–2: içindekiler ve künye InDesign kaynaklarından (`İnşa 1 REV3 165x235.indd`, `İnşa 2 YENİ.indd`); kapaklar WEB kapak
+  PDF'lerinden InDesign ile JPG (`assets/img/insa/sayi-N.jpg`). 1. ve 2. sayıyı "İnsan ve Şehir Akademisi" yayımlamış; editör Ömer Türker.
 - Eserler (ana sayfa): David Collection (minyatür 94/2006 fol.130v, plaket), British Museum (matara), Met (kilim).
 
 ## Teyit / onay bekleyenler
@@ -77,6 +85,11 @@ Başkan'ın Mesajı · Mekân ve Konum · Çalışma Alanları. "İletişim" şi
 - [ ] Görsel hakları: David Collection görselleri izin gerektirir; British Museum CC BY-NC-SA; Met Open Access
 - [ ] Harita konumu (şimdilik "Aydos Kalesi, Sultanbeyli" araması) ve adres
 - [ ] Telefon, kurumsal e-posta; sosyal medya hesap adları (`sultanbeylidm`)
+- [ ] **İhtisas Halkaları: "Din ve İrfan" mı "İnanç ve İrfan" mı?** (şema ve giriş metni "Din", docx alt başlığı "İnanç"; sitede "Din ve İrfan")
+- [ ] Başkan’ın mesajı ve özgeçmiş metni (şimdi lorem ipsum)
+- [ ] İnşa 2 — Mustafa Öksüz makalesinin DOI'si künyede 1. sayıdaki Midilli makalesiyle aynı (10466527); doğru DOI bulunana kadar bağlantı yok
+- [ ] İnşa 1 sayfa numaraları: içindekiler ile makale künyeleri bazı yazılarda farklı (ör. Yıldız 94–113 / 98–115); sitede içindekiler esas alındı
+- [ ] Sayı PDF'leri: sitede mi barındırılacak (toplam ~45 MB) yoksa yalnızca DOI/Zenodo bağlantısı mı?
 - [ ] Bülten formu servisi; İnşa amaç ve kapsam metni; yayın listesindeki editör adları
 
 ## Revizyon günlüğü
@@ -87,3 +100,5 @@ Başkan'ın Mesajı · Mekân ve Konum · Çalışma Alanları. "İletişim" şi
 - 2026-11-15 — Ana sayfa INDD düzeninde yeniden kuruldu; şablon sistemi (`_kaynak/` + `olustur.py`);
   Hakkımızda açılır menüsü ve sayfası; Dr. İsmail Niyazi Kurtulmuş Kimdir? sayfası; mekân fotoğrafları;
   InDesign çalışma dökümanı ve araçları. Eski ana sayfa A/B: commit 5619b97.
+- 2026-11-16 — Başkan’ın Mesajı sayfası (lorem ipsum + fotoğraf); İhtisas Halkaları sayfası (koordinatör metni, amblem şeması);
+  İnşa sayfası üç sayıyı kapsayacak şekilde genişletildi (kapaklar, içindekiler); menü ve alt bilgi bağlantıları; çalışma dökümanı 6 sayfa.
