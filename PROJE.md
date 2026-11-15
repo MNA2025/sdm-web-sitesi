@@ -25,7 +25,8 @@ Hedef: tasarımı tamamlamak, tüm sayfaları gerçek içerikle üretmek ve yay�
 
 1. Metin/düzen değişikliği → `_kaynak/` altında; stil → `assets/css/style.css`
 2. `python _araclar/olustur.py` → kökteki sayfalar üretilir
-3. Görsel seçimi değiştiyse → `powershell -File _araclar/gorseller.ps1`
+3. Görsel seçimi değiştiyse → `powershell -File _araclar/gorseller.ps1`;
+   İnşa PDF'leri → `powershell -File _araclar/pdfler.ps1` (`assets/pdf/` Git'e girmez, ~110 MB; **yayına yüklemeden önce çalıştırılmalı**)
 4. Çalışma dökümanını tazele → yerel sunucu açıkken `powershell -File _araclar/calisma_dokumani.ps1`
    (ekran görüntülerini yeniler, INDD'de görselleri değiştirir; **Revizyon notları** katmanına dokunmaz)
 5. Önizleme: `python -m http.server 8765 -d site` → http://127.0.0.1:8765 (yalnızca bu bilgisayarda açılır)
@@ -89,7 +90,7 @@ Başkan’ın Mesajı (→ baskan.html) · Mekân ve Konum · Çalışma Alanlar
 - [ ] Başkan’ın mesajı ve özgeçmiş metni (şimdi lorem ipsum)
 - [ ] İnşa 2 — Mustafa Öksüz makalesinin DOI'si künyede 1. sayıdaki Midilli makalesiyle aynı (10466527); doğru DOI bulunana kadar bağlantı yok
 - [ ] İnşa 1 sayfa numaraları: içindekiler ile makale künyeleri bazı yazılarda farklı (ör. Yıldız 94–113 / 98–115); sitede içindekiler esas alındı
-- [ ] Sayı PDF'leri: sitede mi barındırılacak (toplam ~45 MB) yoksa yalnızca DOI/Zenodo bağlantısı mı?
+- [ ] İnşa 2'nin makale PDF'leri yalnızca eski `Makaleler PDF` klasöründe (tam sayıdan önce); güncel makale PDF'leri gelirse eklenecek
 - [ ] Bülten formu servisi; İnşa amaç ve kapsam metni; yayın listesindeki editör adları
 
 ## Revizyon günlüğü
@@ -102,3 +103,4 @@ Başkan’ın Mesajı (→ baskan.html) · Mekân ve Konum · Çalışma Alanlar
   InDesign çalışma dökümanı ve araçları. Eski ana sayfa A/B: commit 5619b97.
 - 2026-11-16 — Başkan’ın Mesajı sayfası (lorem ipsum + fotoğraf); İhtisas Halkaları sayfası (koordinatör metni, amblem şeması);
   İnşa sayfası üç sayıyı kapsayacak şekilde genişletildi (kapaklar, içindekiler); menü ve alt bilgi bağlantıları; çalışma dökümanı 6 sayfa.
+- 2026-11-16 — İnşa PDF'leri: 3 tam sayı + 17 makale (1. ve 3. sayı) `assets/pdf/insa/`; `_araclar/pdfler.ps1`, `.gitignore`.

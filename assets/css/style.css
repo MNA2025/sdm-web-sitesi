@@ -634,3 +634,11 @@ figcaption{font-family:var(--sans);font-size:.8125rem;color:var(--soluk);margin-
   .kapaklar{grid-template-columns:1fr 1fr}
   .kapaklar .kapak-kart:first-child{grid-column:1/-1;max-width:62%}
 }
+
+.pdf-bag{margin-left:14px;padding:2px 8px;border:1px solid var(--cizgi);font-weight:600;letter-spacing:.06em;color:var(--lacivert)}
+.pdf-bag:hover{border-color:var(--sari);background:rgba(249,167,32,.12)}
+.sayi-yan .tam+.sayi-not{margin-top:14px}
+
+.doi .pdf-bag::before{content:none}
+.doi .pdf-bag{border-bottom:1px solid var(--cizgi)}
+
