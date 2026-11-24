@@ -76,6 +76,19 @@ Başkan’ın Mesajı (→ baskan.html) · Mekân ve Konum · Çalışma Alanlar
   PDF'lerinden InDesign ile JPG (`assets/img/insa/sayi-N.jpg`). 1. ve 2. sayıyı "İnsan ve Şehir Akademisi" yayımlamış; editör Ömer Türker.
 - Eserler (ana sayfa): David Collection (minyatür 94/2006 fol.130v, plaket), British Museum (matara), Met (kilim).
 
+## Sunucu ve yayın (Bilgi İşlem, 2026-11-24)
+
+Kaynak: `../2026-11-24 Bilgi İşlem Bilgileri/dusuncemerkezi_bilgileri.pdf`. **Şifreler yalnızca o belgede; bu dosyaya, Git'e ve betiklere yazılmaz.**
+
+- Adres: `dusuncemerkezi.sultanbeyli.bel.tr` (SSL var). Demo: `/demo` (şifreli korunmuş dizin).
+- Linux, PHP 8.3, MySQL (`dusuncemervt`; phpMyAdmin `www.sultanbeyli.bel.tr:8443` — büyük olasılıkla Plesk). Disk sorunu yok.
+- Yükleme: FTP, port 21 (şifresiz bağlantı — FTPS/SFTP soruldu).
+- E-posta: `dusuncemerkezi@sultanbeyli.bel.tr`, sunucu `mail.sultanbeyli.bel.tr`; gönderim sınırı yok, ek 25 MB;
+  SPF/DKIM/DMARC var. İletişim ve başvuru formları bu adrese.
+- Listmonk kurulabilir, kurulmadı. KVKK: belediyenin genel aydınlatma metni. Kurumsal kimlik: sultanbeyli.bel.tr/kurumsal-kimlik.
+- Yedekleme var; sorunlarda Bilgi İşlem Müdürlüğü.
+- İçerik onayı ve belediye koordinasyonu: SDM koordinatörü.
+
 ## Teyit / onay bekleyenler
 
 - [x] Kurtulmuş'un vefatı: 12 Ağustos 1986, Edirnekapı Şehitliği (koordinatör metni). Vefat yeri metinde yok.
