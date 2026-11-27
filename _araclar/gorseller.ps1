@@ -18,6 +18,13 @@ $web   = Split-Path $site -Parent   # .../2026-11-05 WEB Sitesi
 $liste = @(
   # --- İhtisas Halkaları (koordinatör dokümanı "SDM- WEB SİTESİ.docx"; görselin alttaki yazısı kırpıldı) ---
   @("$web\Web varlıkları\Koordinatör\ihtisas-halkalari-salon.png", 'foto/ihtisas-salon', @(1672,900), 'f:0,0,1,0.765'),
+  # --- Düşünce Gündemi (koordinatör dokümanı "WEB -2.docx", 2026-11-27; görseller Web varlıkları/Koordinatör'e çıkarıldı) ---
+  @("$web\Web varlıkları\Koordinatör\dusunce-gundemi-1.png", 'program/dusunce-gundemi',       @(1383,800), ''),
+  @("$web\Web varlıkları\Koordinatör\dusunce-gundemi-2.png", 'program/dusunce-gundemi-ornek', @(1672,900), ''),
+  # --- Haber: İnşa yayın kurulu toplantısı (2026-11-27 Siteye ek) ---
+  @("$web\2026-11-27 Siteye ek\WhatsApp Image 2026-11-27 at 16.02.002.jpeg", 'haber/insa-kurul-masa',  @(1280,800), ''),
+  @("$web\2026-11-27 Siteye ek\WhatsApp Image 2026-11-27 at 16.02.001.jpeg", 'haber/insa-kurul-teras', @(1280,800), ''),
+  @("$web\2026-11-27 Siteye ek\WhatsApp Image 2026-11-27 at 16.02.00.jpeg",  'haber/insa-kurul-yakin', @(1600,800), ''),
   # --- Başkan (sultanbeyli.bel.tr) ---
   @("$web\calismalar-hizlandi-haber-6-scaled.jpeg", 'baskan/portre',  @(1000,600), 'f:0.20,0.08,0.76,0.854'),
   @("$web\ali-tombas-detay.jpeg",                   'baskan/bayrak',  @(1140),     ''),

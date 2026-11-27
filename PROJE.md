@@ -50,16 +50,19 @@ ya da `SDM Ana Sayfa.indd` gibi kendi tasarım dosyasında yapıp gösterebilir.
 | Sayfa | Dosya | Durum |
 |---|---|---|
 | Ana sayfa | `index.html` | INDD düzeni: ortalanmış logo, menü + sosyal ikonlar, minyatür vitrin, öne çıkan makale, 3 kart; + mekân bandı (Düşünce-Merkezi.png), haberler, bülten |
-| Hakkımızda | `hakkimizda.html` | Biz Kimiz? · Kurtulmuş özeti · Amaçlar, Hedefler · Başkan'ın Mesajı · Mekân ve Konum · Çalışma Alanları · Logonun Hikâyesi |
-| Dr. İsmail Niyazi Kurtulmuş Kimdir? | `ismail-niyazi-kurtulmus.html` | Ana metin koordinatörden (2026-11-16): hayatı, gençlerin eğitimi, vakıf hizmetleri, "Bir ismin ardındaki miras". Kitaptan: zaman çizelgesi, hatıralar, "Fatih’te bir muayenehane", arşiv fotoğrafları |
-| Başkan’ın Mesajı | `baskan.html` | Ali Tombaş portresi (sultanbeyli.bel.tr); mesaj ve özgeçmiş **lorem ipsum yer tutucu** |
-| İhtisas Halkaları | `ihtisas-halkalari.html` | Koordinatör dokümanı (`SDM- WEB SİTESİ.docx`) metni; amblem üzerinde 6 halka şeması (SVG, tıklanır); katılım |
+| Hakkımızda | `hakkimizda.html` | Biz Kimiz? (koordinatör metni, `WEB -2.docx`) · Başkan’ın Mesajı özeti · Amaçlar ve Hedefler · Çalışma Alanları · Kurtulmuş özeti · Mekân · Logonun Hikâyesi (+ İstanbulensis fotoğrafı) |
+| Dr. İsmail Niyazi Kurtulmuş Kimdir? | `ismail-niyazi-kurtulmus.html` | Koordinatör metni + kitaptan zaman çizelgesi, hatıra, muayenehane. 2026-11-27: İYC vurgusu sadeleştirildi; fotoğraflar yalnızca doğrudan Kurtulmuş (portre, Dolmabahçe, iki diploma) |
+| Başkan’ın Mesajı | `baskan.html` | Mesaj: koordinatör metni "Fikir üreten bir şehir için" (`WEB -2.docx`); özgeçmiş sultanbeyli.bel.tr/baskan bilgilerinden kendi cümlelerimizle |
+| İhtisas Halkaları | `ihtisas-halkalari.html` | Koordinatör dokümanı (`SDM- WEB SİTESİ.docx`) metni; amblem üzerinde 6 halka şeması; katılım. **Yeni metin bekleniyor** |
+| Programlar | `programlar.html` | İhtisas Halkaları özeti · Düşünce Gündemi (koordinatör metni + 2 görsel) · Sempozyumlar / Paneller / Çalıştaylar (taslak tanım, "yakında") |
+| Haberler | `haberler.html` + `haber-*.html` | Tarih sırası (yeni üstte): İnşa yayın kurulu (Kasım 2026, **metin bekleniyor**) · Açılış (24 Ekim 2026, bel.tr haberinden özet) · İnşa 3 |
+| İletişim | `iletisim.html` | Adres, 444 98 92, sdm@sultanbeyli.bel.tr, İnşa e-postası, harita |
 | İnşa Dergisi | `insa.html` | 3 sayının kapakları + içindekiler (başlık, İng. başlık, yazar, kurum, sayfa, DOI); dergi hakkında, kurullar, gönderim |
-| Etkinlikler, Yayınlar, Haberler, Galeri, EN, KVKK, Çerez | — | Yapılmadı (menüde bağlantılı) |
+| Galeri, Yayınlar (kitaplar), EN, KVKK, Çerez | — | Yapılmadı (menüde bağlantılı) |
 
-Menü: **Hakkımızda** açılır menüsü → Biz Kimiz? · Dr. İsmail Niyazi Kurtulmuş Kimdir? · Amaçlar, Hedefler ·
-Başkan’ın Mesajı (→ baskan.html) · Mekân ve Konum · Çalışma Alanları: İhtisas Halkaları (→ ihtisas-halkalari.html).
-"İletişim" şimdilik Mekân ve Konum'a gider. Hakkımızda sayfasındaki ilgili bölümler özet + bağlantı olarak kaldı.
+Menü (2026-11-27, koordinatörle): Hakkımızda (Biz Kimiz? · Başkan’ın Mesajı · Amaçlar ve Hedefler · Dr. İsmail Niyazi Kurtulmuş · Mekân)
+· Programlar (İhtisas Halkaları · Düşünce Gündemi · Sempozyumlar · Paneller · Çalıştaylar) · Yayınlar (İnşa Dergisi) · Haberler · Galeri · İletişim.
+"Etkinlikler" kaldırıldı. Yeni haber eklerken: `haber-<ad>.html` + haberler.html listesinin en üstü + ana sayfa haber kutusu.
 
 ## Kaynaklar
 
@@ -100,7 +103,12 @@ Kaynak: `../2026-11-24 Bilgi İşlem Bilgileri/dusuncemerkezi_bilgileri.pdf`. **
 - [ ] Harita konumu (şimdilik "Aydos Kalesi, Sultanbeyli" araması) ve adres
 - [ ] Telefon, kurumsal e-posta; sosyal medya hesap adları (`sultanbeylidm`)
 - [ ] **İhtisas Halkaları: "Din ve İrfan" mı "İnanç ve İrfan" mı?** (şema ve giriş metni "Din", docx alt başlığı "İnanç"; sitede "Din ve İrfan")
-- [ ] Başkan’ın mesajı ve özgeçmiş metni (şimdi lorem ipsum)
+- [x] Başkan’ın mesajı (koordinatör, 2026-11-27) ve özgeçmiş (bel.tr)
+- [ ] **E-posta adresi:** koordinatör `sdm@sultanbeyli.bel.tr` verdi; Bilgi İşlem `dusuncemerkezi@sultanbeyli.bel.tr` tanımladı — hangisi?
+- [ ] İnşa yayın kurulu haberinin metni, tarihi; açılış haberi için tören fotoğrafları (bel.tr haberinde 8 görsel)
+- [ ] İstanbulensis: yalnızca 1 küçük fotoğraf var (`Kurumsal Kimlik/YRD`, S. Yüzbaşıoğlu, 850 px) — kullanım izni + daha iyi fotoğraflar
+- [ ] Yayınlar menüsü şimdilik yalnızca İnşa; kitaplar/raporlar sayfası gelince eklenecek
+- [ ] Sempozyum, panel, çalıştay tanımları (taslak)
 - [ ] İnşa 2 — Mustafa Öksüz makalesinin DOI'si künyede 1. sayıdaki Midilli makalesiyle aynı (10466527); doğru DOI bulunana kadar bağlantı yok
 - [ ] İnşa 1 sayfa numaraları: içindekiler ile makale künyeleri bazı yazılarda farklı (ör. Yıldız 94–113 / 98–115); sitede içindekiler esas alındı
 - [ ] İnşa 2'nin makale PDF'leri yalnızca eski `Makaleler PDF` klasöründe (tam sayıdan önce); güncel makale PDF'leri gelirse eklenecek
@@ -119,3 +127,6 @@ Kaynak: `../2026-11-24 Bilgi İşlem Bilgileri/dusuncemerkezi_bilgileri.pdf`. **
 - 2026-11-16 — İnşa PDF'leri: 3 tam sayı + 17 makale (1. ve 3. sayı) `assets/pdf/insa/`; `_araclar/pdfler.ps1`, `.gitignore`.
 - 2026-11-16 — Kurtulmuş sayfası koordinatör metniyle yeniden kuruldu (vefat 1986, tıp 1945, İYC yönetimi 1959–1976, vakıf kuruculukları, merkezin 24 Ekim 2026 açılışı); "Şehir Düşünce Merkezimizi" → "Düşünce Merkezimizi" düzeltildi.
 - 2026-11-16 — Ana sayfa haberleri: 24 Ekim 2026 açılış haberi (Kurtulmuş sayfasının miras bölümüne bağlı); İnşa haberi insa.html'e bağlandı.
+- 2026-11-27 — Koordinatör revizyonları: yeni menü (Hakkımızda · Programlar · Yayınlar · Haberler · Galeri · İletişim; Etkinlikler kaldırıldı);
+  Programlar, Haberler, iki haber (açılış, İnşa yayın kurulu) ve İletişim sayfaları; Başkan mesajı ve özgeçmişi; Hakkımızda "Biz Kimiz?" yeni metin
+  ve yeni bölüm sırası; Kurtulmuş sayfasında İYC vurgusu sadeleştirildi, toplu fotoğraflar çıkarıldı; yeni iletişim bilgileri; İstanbulensis fotoğrafı.
