@@ -734,3 +734,16 @@ figcaption{font-family:var(--sans);font-size:.8125rem;color:var(--soluk);margin-
   .haber--buyuk{grid-template-columns:1fr;gap:16px}
   .hd-galeri{grid-template-columns:1fr}
 }
+/* İstanbulensis fotoğraf ikilisi (2026-11-29): flex-grow = en-boy oranı → iki görsel eşit yükseklikte */
+.cicek-ikili{display:flex;flex-wrap:wrap;gap:clamp(12px,2vw,24px);margin-top:clamp(48px,6vw,80px)}
+.cicek-ikili figure{margin:0;min-width:0;background:#000}
+.cicek-yatay{flex:1.5 1 0}
+.cicek-dikey{flex:.6667 1 0}
+.cicek-ikili img{display:block;width:100%;height:auto}
+.cicek-kunye{flex-basis:100%;margin:0;font-family:var(--sans);font-size:.8125rem;color:var(--soluk)}
+.cicek-kunye a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.cicek-ikili + .cicek-galeri{margin-top:clamp(32px,4vw,56px)}
+@media (max-width:640px){
+  .cicek-yatay,.cicek-dikey{flex:1 1 100%}
+  .cicek-dikey img{aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+}

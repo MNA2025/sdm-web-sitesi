@@ -25,6 +25,9 @@ $liste = @(
   @("$web\2026-11-27 Siteye ek\WhatsApp Image 2026-11-27 at 16.02.002.jpeg", 'haber/insa-kurul-masa',  @(1280,800), ''),
   @("$web\2026-11-27 Siteye ek\WhatsApp Image 2026-11-27 at 16.02.001.jpeg", 'haber/insa-kurul-teras', @(1280,800), ''),
   @("$web\2026-11-27 Siteye ek\WhatsApp Image 2026-11-27 at 16.02.00.jpeg",  'haber/insa-kurul-yakin', @(1600,800), ''),
+  # --- İstanbulensis (Wikimedia Commons, Motohiro Sunouchi, CC BY 4.0; 3840 px küçük kopya indirildi 2026-11-29) ---
+  @("$web\Web varlıkları\Istanbulensis-Commons\istanbulensis-sunouchi-182755.jpg", 'foto/istanbulensis-acik', @(2400,1200), ''),
+  @("$web\Web varlıkları\Istanbulensis-Commons\istanbulensis-sunouchi-183026.jpg", 'foto/istanbulensis-dikey', @(1200,700), ''),
   # --- Başkan (sultanbeyli.bel.tr) ---
   @("$web\calismalar-hizlandi-haber-6-scaled.jpeg", 'baskan/portre',  @(1000,600), 'f:0.20,0.08,0.76,0.854'),
   @("$web\ali-tombas-detay.jpeg",                   'baskan/bayrak',  @(1140),     ''),

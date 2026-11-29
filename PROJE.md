@@ -106,7 +106,9 @@ Kaynak: `../2026-11-24 Bilgi İşlem Bilgileri/dusuncemerkezi_bilgileri.pdf`. **
 - [x] Başkan’ın mesajı (koordinatör, 2026-11-27) ve özgeçmiş (bel.tr)
 - [ ] **E-posta adresi:** koordinatör `sdm@sultanbeyli.bel.tr` verdi; Bilgi İşlem `dusuncemerkezi@sultanbeyli.bel.tr` tanımladı — hangisi?
 - [ ] İnşa yayın kurulu haberinin metni, tarihi; açılış haberi için tören fotoğrafları (bel.tr haberinde 8 görsel)
-- [ ] İstanbulensis: yalnızca 1 küçük fotoğraf var (`Kurumsal Kimlik/YRD`, S. Yüzbaşıoğlu, 850 px) — kullanım izni + daha iyi fotoğraflar
+- [x] İstanbulensis: 2 açık lisanslı fotoğraf eklendi (Wikimedia Commons, Motohiro Sunouchi, CC BY 4.0 — atıf sayfada; kaynak `Web varlıkları/Istanbulensis-Commons`). Not: koleksiyon bitkisi, Commons açıklamasında köken "Aydın" yazıyor.
+- [ ] İstanbulensis: S. Yüzbaşıoğlu fotoğrafı için kullanım izni. Doğal ortam fotoğrafı için iNaturalist'te izin istenebilir: ahmettahaturk (Şalgamlı Ormanı, Sultanbeyli, CC BY-NC, gözlem 70218163), Levent Can (Aydos Ormanı, tüm hakları saklı, gözlem 55621888).
+- [ ] Logo metni "Aydos Ormanı ... açtığı tek yerdir" diyor; iNaturalist kayıtları Kartal, Beykoz, Çekmeköy'de de gösteriyor — koordinatörle ifadeyi teyit et.
 - [ ] Yayınlar menüsü şimdilik yalnızca İnşa; kitaplar/raporlar sayfası gelince eklenecek
 - [ ] Sempozyum, panel, çalıştay tanımları (taslak)
 - [ ] İnşa 2 — Mustafa Öksüz makalesinin DOI'si künyede 1. sayıdaki Midilli makalesiyle aynı (10466527); doğru DOI bulunana kadar bağlantı yok
@@ -130,3 +132,4 @@ Kaynak: `../2026-11-24 Bilgi İşlem Bilgileri/dusuncemerkezi_bilgileri.pdf`. **
 - 2026-11-27 — Koordinatör revizyonları: yeni menü (Hakkımızda · Programlar · Yayınlar · Haberler · Galeri · İletişim; Etkinlikler kaldırıldı);
   Programlar, Haberler, iki haber (açılış, İnşa yayın kurulu) ve İletişim sayfaları; Başkan mesajı ve özgeçmişi; Hakkımızda "Biz Kimiz?" yeni metin
   ve yeni bölüm sırası; Kurtulmuş sayfasında İYC vurgusu sadeleştirildi, toplu fotoğraflar çıkarıldı; yeni iletişim bilgileri; İstanbulensis fotoğrafı.
+- 2026-11-29 — Logonun hikâyesine 2 İstanbulensis fotoğrafı (Commons, CC BY 4.0) ve atıf satırı eklendi; çiçek notundaki "yalnızca Aydos" ifadesi yumuşatıldı.
