@@ -26,7 +26,7 @@ Hedef: tasarımı tamamlamak, tüm sayfaları gerçek içerikle üretmek ve yay�
 1. Metin/düzen değişikliği → `_kaynak/` altında; stil → `assets/css/style.css`
 2. `python _araclar/olustur.py` → kökteki sayfalar üretilir
 3. Görsel seçimi değiştiyse → `powershell -File _araclar/gorseller.ps1`;
-   İnşa PDF'leri → `powershell -File _araclar/pdfler.ps1` (`assets/pdf/` Git'e girmez, ~110 MB; **yayına yüklemeden önce çalıştırılmalı**)
+   İnşa PDF'leri → `powershell -File _araclar/pdfler.ps1` (`assets/pdf/` ~100 MB; 2026-12-02'den beri Git'te — GitHub deposu developer için)
 4. Çalışma dökümanını tazele → yerel sunucu açıkken `powershell -File _araclar/calisma_dokumani.ps1`
    (ekran görüntülerini yeniler, INDD'de görselleri değiştirir; **Revizyon notları** katmanına dokunmaz)
 5. Önizleme: `python -m http.server 8765 -d site` → http://127.0.0.1:8765 (yalnızca bu bilgisayarda açılır)
