@@ -1,2 +1,4 @@
-# Büyük PDF'ler: _araclar/pdfler.ps1 ile kaynaklardan kopyalanır
-assets/pdf/
+﻿# Yerel/geçici dosyalar
+Thumbs.db
+.DS_Store
+*.tmp
