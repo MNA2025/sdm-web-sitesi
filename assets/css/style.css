@@ -747,3 +747,92 @@ figcaption{font-family:var(--sans);font-size:.8125rem;color:var(--soluk);margin-
   .cicek-yatay,.cicek-dikey{flex:1 1 100%}
   .cicek-dikey img{aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
 }
+
+/* ==========================================================================
+   İhtisas Halkaları — dönem programı ve halka sayfaları (halka-*.html)
+   Veri: _kaynak/veri/halkalar.json
+   ========================================================================== */
+.dugme--pasif{background:var(--kagit-2);border-color:var(--cizgi);color:var(--soluk);cursor:not-allowed}
+.dugme--cizgi-acik{color:#fff;border-color:rgba(255,255,255,.55)}
+.dugme--cizgi-acik:hover{background:#fff;color:var(--lacivert-gece)}
+.ih-katilim .dugme + .dugme{margin-left:12px}
+.hk-bag{display:inline-block;margin-top:16px}
+.hk-bos{color:var(--soluk);font-style:italic}
+.hk-taslak{font-family:var(--sans);font-size:.875rem;line-height:1.5;color:var(--metin);background:rgba(249,167,32,.12);border-left:3px solid var(--sari);padding:12px 16px;margin:0 0 36px;max-width:56em}
+.hk-donem{background:var(--kagit-2);border-top:1px solid var(--cizgi)}
+.hk-kartlar{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,3.4vw,48px) clamp(20px,3vw,40px)}
+.hk-kart a{display:block}
+.hk-kart .etiket{margin:0 0 8px}
+.hk-kart h3{font-size:clamp(1.375rem,2vw,1.75rem);margin-bottom:8px}
+.hk-kart:hover h3{text-decoration:underline;text-decoration-color:var(--sari);text-underline-offset:4px}
+.hk-kart-kisi{font-style:italic;font-size:1.0625rem;color:var(--lacivert);margin:0 0 6px}
+.hk-kart-bilgi{font-family:var(--sans);font-size:.875rem;line-height:1.55;color:var(--soluk);margin:0}
+.hk-kart-afis,.hkd-afis{position:relative;margin:0 0 22px;overflow:hidden;background:var(--lacivert-gece)}
+.hk-kart-afis{aspect-ratio:4/5}
+.hk-kart-afis img:not(.hk-tipo-cicek){width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.hk-kart:hover .hk-kart-afis img:not(.hk-tipo-cicek){transform:scale(1.03)}
+.hk-rozet{position:absolute;top:0;left:0;z-index:2;display:flex;align-items:center;gap:10px;background:var(--sari);color:var(--lacivert-gece);font-family:var(--sans);padding:10px 16px 10px 14px}
+.hk-rozet b{font-size:1.75rem;font-weight:600;line-height:1}
+.hk-rozet span{font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;line-height:1.2}
+/* Afiş yokken: SDM kimliğinde tipografik kart */
+.hk-tipo{display:flex;flex-direction:column;justify-content:flex-end;gap:12px;padding:clamp(24px,2.6vw,36px);color:#fff;
+  background:radial-gradient(120% 80% at 100% 0,rgba(16,64,118,.95),transparent 60%),linear-gradient(160deg,var(--lacivert-koyu),var(--lacivert-gece));
+  transition:background-color .3s}
+.hk-tipo::before{content:"";position:absolute;inset:clamp(12px,1.4vw,18px);border:1px solid rgba(249,167,32,.35);pointer-events:none}
+.hk-tipo-cicek{position:absolute;top:clamp(26px,2.8vw,38px);right:clamp(26px,2.8vw,38px);width:40px;height:40px}
+.hk-tipo-ust{font-family:var(--serif);font-variant:small-caps;text-transform:lowercase;letter-spacing:.28em;font-size:.875rem;color:var(--sari)}
+.hk-tipo-alan{font-family:var(--serif);font-size:clamp(1.9rem,2.9vw,2.6rem);line-height:1.04;font-weight:500;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:16px}
+.hk-tipo-alt{font-family:var(--sans);font-size:.8125rem;line-height:1.55;letter-spacing:.04em;color:#c9d5e4}
+
+.hkd-bas .kap{padding-bottom:clamp(32px,4vw,48px)}
+.hkd-bas h1{font-size:clamp(2.4rem,5vw,4rem);font-weight:400;line-height:1.06;margin:14px 0 12px}
+.hkd-kisi{font-style:italic;font-size:clamp(1.25rem,1.9vw,1.5rem);color:var(--lacivert);margin:0}
+.hkd-ic{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:clamp(40px,6vw,96px);align-items:start;padding-block:clamp(40px,5vw,72px) var(--bolum)}
+.hkd-afis{aspect-ratio:16/8}
+.hkd-afis.hk-tipo{padding:clamp(28px,4vw,56px)}
+.hkd-afis .hk-tipo-alan{font-size:clamp(2.2rem,4.6vw,3.75rem);max-width:12em}
+.hkd-afis img:not(.hk-tipo-cicek){width:100%;height:100%;object-fit:cover}
+.hkd-ana .hk-taslak{margin-top:-6px;font-size:.875rem}
+.hkd-ana section + section{margin-top:clamp(40px,5vw,56px)}
+.hkd-ana h2{font-size:clamp(1.6rem,2.4vw,2rem);margin:0 0 16px;padding-top:20px;border-top:2px solid var(--lacivert)}
+.hkd-ana p{font-size:1.1875rem;max-width:38em}
+.hkd-program,.hkd-kosul{list-style:none;margin:0;padding:0;max-width:44em}
+.hkd-program li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--cizgi)}
+.hkd-program li span{font-family:var(--sans);font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--soluk);padding-top:5px}
+.hkd-kosul li{position:relative;padding:0 0 12px 28px}
+.hkd-kosul li::before{content:"";position:absolute;left:4px;top:.62em;width:9px;height:9px;background:var(--sari);transform:rotate(45deg)}
+.hkd-yan{position:sticky;top:96px}
+.hkd-kutu{background:var(--beyaz);border-top:3px solid var(--lacivert);box-shadow:0 1px 0 var(--cizgi),0 18px 40px -28px rgba(8,31,59,.45);padding:28px 28px 24px}
+.hkd-kutu .etiket{margin:0 0 14px;color:var(--sari-koyu)}
+.hkd-kutu dl{margin:0 0 24px}
+.hkd-kutu dl div{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--cizgi)}
+.hkd-kutu dl div:first-child{border-top:1px solid var(--cizgi)}
+.hkd-kutu dt{font-family:var(--sans);font-size:.6875rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--soluk);padding-top:4px}
+.hkd-kutu dd{margin:0;font-size:1.0625rem;line-height:1.4;color:var(--murekkep)}
+.hkd-kayit{width:100%;justify-content:center;font-size:1rem;padding-block:16px}
+.hkd-kutu .dugme--sari{letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.hkd-not{font-family:var(--sans);font-size:.8125rem;line-height:1.5;color:var(--soluk);margin:12px 0 0}
+.hkd-diger{background:var(--kagit-2);border-top:1px solid var(--cizgi);padding-block:clamp(48px,6vw,80px)}
+.hkd-diger h2{margin:0 0 24px}
+.hkd-diger ul{list-style:none;margin:0 0 32px;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+.hkd-diger li a{display:flex;flex-direction:column;gap:8px;border-top:2px solid var(--lacivert);padding-top:14px;font-size:1.25rem;line-height:1.2;color:var(--lacivert)}
+.hkd-diger li a:hover{color:var(--sari-koyu)}
+.hkd-diger li .etiket{font-size:.6875rem}
+@media (max-width:1080px){
+  .hk-kartlar{grid-template-columns:1fr 1fr}
+  .hkd-ic{grid-template-columns:minmax(0,1fr) 300px}
+  .hkd-diger ul{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:860px){
+  .hkd-ic{grid-template-columns:1fr}
+  .hkd-yan{position:static;order:-1}
+  .hkd-afis.hk-tipo{display:none}
+  .hkd-afis{aspect-ratio:16/10}
+  .hkd-diger ul{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .hk-kartlar,.hkd-diger ul{grid-template-columns:1fr}
+  .hkd-program li{grid-template-columns:1fr;gap:4px}
+  .hkd-afis{aspect-ratio:4/5}
+  .ih-katilim .dugme + .dugme{margin:12px 0 0}
+}

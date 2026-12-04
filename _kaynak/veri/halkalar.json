@@ -1,0 +1,110 @@
+{
+  "_not": "İhtisas Halkaları dönem programı. olustur.py bu dosyadan ihtisas-halkalari.html içindeki kartları ve her halka için halka-<slug>.html sayfasını üretir. taslak:true iken sayfalarda 'taslak' uyarısı görünür. ulak: ulakBELL WebBasvuru adresi (boşsa düğme 'Kayıt yakında açılacak' olur). afis: assets/img/halka/ altında afiş görseli (boşsa tipografik kart).",
+  "donem": "2027 Bahar Dönemi",
+  "donem_kisa": "Bahar 2027",
+  "taslak": true,
+  "yer": "Sultanbeyli Düşünce Merkezi",
+  "kayit_kosullari": [
+    "Başvurular Sultanbeyli Belediyesi ulakBELL başvuru sistemi üzerinden alınır; T.C. kimlik numarası ve SMS doğrulaması istenir.",
+    "Kontenjan sınırlıdır; başvurular yürütücü tarafından değerlendirilir ve sonuç SMS ya da e-posta ile bildirilir.",
+    "Katılımcıların her oturuma okumaları yaparak hazırlıklı gelmesi beklenir."
+  ],
+  "halkalar": [
+    {
+      "slug": "dusunce-medeniyet",
+      "alan": "Düşünce ve Medeniyet",
+      "baslik": "Düşünce ve Medeniyet Halkası",
+      "yurutucu": "",
+      "baslangic": "2027-02-15",
+      "hafta": 10,
+      "saat": "19.00–21.00",
+      "kontenjan": 20,
+      "ulak": "",
+      "afis": "",
+      "baglam": [
+        "Felsefe, ahlak ve düşünce tarihi çerçevesindeki çalışmaların odağında, insan ve toplum anlayışları ile medeniyet tasavvurları yer almaktadır.",
+        "Klasik ve çağdaş metinler üzerinden yürütülecek müzakerelerde bilgi, varlık, değer ve birlikte yaşama meseleleri tartışılacak, farklı düşünce gelenekleri arasında karşılaştırmalı okumalara yer verilecektir."
+      ]
+    },
+    {
+      "slug": "tarih-hafiza",
+      "alan": "Tarih ve Hafıza",
+      "baslik": "Tarih ve Hafıza Halkası",
+      "yurutucu": "",
+      "baslangic": "2027-02-16",
+      "hafta": 10,
+      "saat": "19.00–21.00",
+      "kontenjan": 20,
+      "ulak": "",
+      "afis": "",
+      "baglam": [
+        "Tarihsel kaynakların okunması, geçmişin yorumlanması ve toplumsal hafızanın oluşumu bu alandaki çalışmaların temel konularıdır.",
+        "Arşiv belgeleri, tarih metinleri ve sözlü tanıklıklar üzerinden gerçekleştirilecek çalışmalarda tarih araştırmalarının yöntemleri, kültürel miras ve geçmişin kimlik ve aidiyetle ilişkisi üzerinde durulacaktır."
+      ]
+    },
+    {
+      "slug": "sehir-mekan",
+      "alan": "Şehir ve Mekân",
+      "baslik": "Şehir ve Mekân Halkası",
+      "yurutucu": "",
+      "baslangic": "2027-02-17",
+      "hafta": 10,
+      "saat": "19.00–21.00",
+      "kontenjan": 20,
+      "ulak": "",
+      "afis": "",
+      "baglam": [
+        "Şehir, tarihî birikimin, toplumsal ilişkilerin ve kültürel anlamların mekânda biçimlendiği bir bütün olarak ele alınacaktır. Mimarlık, şehir tarihi, sosyoloji ve mekân düşüncesinden hareketle yürütülecek okuma ve müzakerelerde yerleşme biçimleri, kamusal hayat ve gündelik yaşam üzerinde durulacaktır.",
+        "Mekânın üretimi ve dönüşümü, hafıza, aidiyet, estetik ve müşterek yaşam meseleleriyle birlikte tartışılarak şehirlerin geleceğine ilişkin düşünsel ve stratejik değerlendirmelere zemin hazırlanacaktır."
+      ]
+    },
+    {
+      "slug": "sanat-estetik",
+      "alan": "Sanat ve Estetik",
+      "baslik": "Sanat ve Estetik Halkası",
+      "yurutucu": "",
+      "baslangic": "2027-02-18",
+      "hafta": 10,
+      "saat": "19.00–21.00",
+      "kontenjan": 20,
+      "ulak": "",
+      "afis": "",
+      "baglam": [
+        "Sanatsal üretimin düşünsel temelleri, estetik yargının oluşumu ve sanat eserinin anlamlandırılma biçimleri bu alandaki çalışmaların odağında yer almaktadır. Kuramsal metinler ve sanat eserleri üzerinden yürütülecek okuma ve müzakerelerde sanat gelenekleri tarihî ve kültürel bağlamları içinde ele alınacak, gelenek, yorum ve yenilik arasındaki ilişkiler tartışılacaktır.",
+        "Sanatın insan tecrübesi, medeniyet tasavvuru ve kamusal hayatla kurduğu bağlar, estetik kuramı, sanat tarihi ve eleştiri çerçevesinde değerlendirilecektir."
+      ]
+    },
+    {
+      "slug": "edebiyat-dil",
+      "alan": "Edebiyat ve Dil",
+      "baslik": "Edebiyat ve Dil Halkası",
+      "yurutucu": "",
+      "baslangic": "2027-02-19",
+      "hafta": 10,
+      "saat": "19.00–21.00",
+      "kontenjan": 20,
+      "ulak": "",
+      "afis": "",
+      "baglam": [
+        "Dil, düşünce ve edebiyat arasındaki ilişkilerden hareketle edebî metinlerin anlam dünyasına ve anlatım imkânlarına odaklanılacaktır.",
+        "Farklı dönem ve türlerden metinlerin yakın okumalarıyla edebiyat eleştirisi, yorumlama yöntemleri ve edebiyatın tarih ve toplumla ilişkisi tartışılacaktır."
+      ]
+    },
+    {
+      "slug": "din-irfan",
+      "alan": "Din ve İrfan",
+      "baslik": "Din ve İrfan Halkası",
+      "yurutucu": "",
+      "baslangic": "2027-02-20",
+      "hafta": 10,
+      "saat": "10.30–12.30",
+      "kontenjan": 20,
+      "ulak": "",
+      "afis": "",
+      "baglam": [
+        "Dinî düşünce ve tasavvuf geleneğinin temel metinleri üzerinden insanın anlam arayışı, bilgi anlayışı ve ahlakî olgunlaşma meselesi üzerinde durulacaktır.",
+        "Kaynaklara dayalı okuma ve müzakerelerle inanç ve irfan birikiminin temel kavramları, farklı yorumları ve toplumsal hayattaki karşılıkları değerlendirilecektir."
+      ]
+    }
+  ]
+}

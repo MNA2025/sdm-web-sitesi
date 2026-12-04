@@ -43,6 +43,8 @@ Kökteki `*.html` dosyaları **üretilir**, elle düzenlenmez.
    ortak baş/menü ve alt bilgi `_kaynak/parcalar/ust.html`, `alt.html`
 2. Stil: `assets/css/style.css`
 3. Derleme: `python _araclar/olustur.py` (yalnızca Python standart kitaplığı)
+4. İhtisas Halkaları dönem programı: `_kaynak/veri/halkalar.json` → kartlar ve `halka-*.html` sayfaları.
+   Kayıt Ol düğmesi her halkanın ulakBELL WebBasvuru adresine gider (`ulak` alanı; ayrıntı PROJE.md).
 
 `_araclar/` altındaki görsel/PDF/ekran araçları (PowerShell, InDesign JSX) özgün dosyaların bulunduğu
 tasarım bilgisayarına göre yazılmıştır; çıktıları depoya işlenmiş olduğundan demo için gerekmez.

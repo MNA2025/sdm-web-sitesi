@@ -116,6 +116,19 @@ Kaynak: `../2026-11-24 Bilgi İşlem Bilgileri/dusuncemerkezi_bilgileri.pdf`. **
 - [ ] İnşa 2'nin makale PDF'leri yalnızca eski `Makaleler PDF` klasöründe (tam sayıdan önce); güncel makale PDF'leri gelirse eklenecek
 - [ ] Bülten formu servisi; İnşa amaç ve kapsam metni; yayın listesindeki editör adları
 
+## İhtisas Halkaları: dönem programı ve kayıt (2026-12-04)
+
+Koordinatörün isteği: İnsan ve Şehir Akademisi'ndeki "İnşa Okumaları" yapısı (liste → etkinlik sayfası → Kayıt Ol → ulakBELL formu).
+
+- Veri: `_kaynak/veri/halkalar.json` (dönem, her halkanın başlığı, yürütücüsü, başlangıç tarihi, hafta sayısı, saati, kontenjanı, bağlam metni, `ulak` adresi, `afis` görseli). `olustur.py` buradan üretir:
+  `ihtisas-halkalari.html` içindeki "Dönem programı" kartları (`{{HALKA_KARTLARI}}`), alan kartlarındaki bağlantılar (`{{HALKA_BAG:slug}}`) ve `halka-<slug>.html` sayfaları.
+- Afiş yoksa SDM kimliğinde tipografik kart çizilir; afiş gelirse `assets/img/halka/<dosya>` + `"afis": "<dosya>"`.
+- **Kayıt Ol:** her halka için Bilgi İşlem'in ulakBELL'de açacağı WebBasvuru formuna gider (`https://ulakbel.sultanbeyli.bel.tr/WebBasvuru/<form-adı>#/`, yeni sekme). `ulak` boşken düğme "Kayıt yakında açılacak" (pasif).
+  T.C. kimlik no ve SMS doğrulaması belediye sisteminde kalır; sitemizde kişisel veri toplanmaz.
+- ulakBELL formu için önerilen alanlar (İnsan ve Şehir formuyla aynı): T.C. Kimlik No · Doğum tarihi · Ad · Soyad · Cep telefonu · E-posta · Eğitim durumu · Okul · Bölüm · Çalışma durumu · İlçe · İlana nereden ulaştınız · KVKK onayı · SMS doğrulama.
+  Halkalara özgü eklenebilir: Kurum / unvan · Halkaya katılma amacı (kısa metin) · Daha önce okuduğu ilgili eserler.
+- [ ] **Koordinatörden:** halka başlıkları, yürütücüler, tarih ve saatler, kontenjan, varsa afişler. Gelince `taslak: false`.
+- [ ] **Bilgi İşlem'den:** 6 halka için ulakBELL formları ve adresleri; formun başlığında halka adı, tarih ve yer.
 ## Revizyon günlüğü
 
 - 2026-11-05 — İlk HTML sürümü: ana sayfa (A, B), İnşa sayfası.
