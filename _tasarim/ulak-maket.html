@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maket: ulakBELL başvuru formu</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>
+  body{background:#eef1f5}
+  .mk-serit{background:#f9a720;color:#081f3b;font-family:var(--sans);font-size:.8125rem;font-weight:600;letter-spacing:.06em;text-align:center;padding:10px 16px}
+  .mk-ust{background:#fff;border-bottom:1px solid #dfe3ea}
+  .mk-ust-ic{max-width:720px;margin:0 auto;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .mk-ust img{height:52px;width:auto}
+  .mk-ust span{font-family:var(--sans);font-size:.75rem;color:#6b6b73;text-align:right;line-height:1.4}
+  .mk-kart{max-width:720px;margin:32px auto 56px;background:#fff;border-top:4px solid var(--lacivert);box-shadow:0 20px 50px -30px rgba(8,31,59,.45)}
+  .mk-bas{padding:32px 40px 26px;border-bottom:1px solid #e6e8ee}
+  .mk-bas .etiket{margin:0 0 10px;color:var(--sari-koyu)}
+  .mk-bas h1{font-size:2.1rem;font-weight:500;margin:0 0 14px}
+  .mk-bas dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-family:var(--sans);font-size:.9375rem;color:#3a3a40}
+  .mk-bas dt{color:#6b6b73}
+  .mk-bas dd{margin:0}
+  .mk-govde{padding:28px 40px 36px;font-family:var(--sans)}
+  .mk-grup{font-size:.6875rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--lacivert);margin:26px 0 14px;padding-bottom:8px;border-bottom:1px solid #e6e8ee}
+  .mk-grup:first-child{margin-top:0}
+  .mk-satir{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+  .mk-alan{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+  .mk-alan.tam{grid-column:1/-1}
+  .mk-alan label{font-size:.875rem;font-weight:500;color:#1f1d20}
+  .mk-alan label i{color:#c0392b;font-style:normal;margin-left:2px}
+  .mk-alan input,.mk-alan select,.mk-alan textarea{font:inherit;font-size:.9375rem;padding:11px 12px;border:1px solid #c9ced8;background:#fff;color:#6b6b73;border-radius:2px;width:100%;box-sizing:border-box}
+  .mk-alan textarea{min-height:84px;resize:none}
+  .mk-dt{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:8px}
+  .oneri{display:inline-block;margin-left:8px;font-size:.625rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:rgba(249,167,32,.18);color:#8a5a00;padding:2px 6px;vertical-align:2px}
+  .mk-not{font-size:.8125rem;color:#3a3a40;background:#f6f7fa;border-left:3px solid var(--lacivert);padding:12px 14px;margin:6px 0 18px;line-height:1.6}
+  .mk-onay{display:flex;gap:10px;align-items:flex-start;font-size:.875rem;color:#1f1d20;margin-bottom:8px}
+  .mk-onay span.kutu{flex:none;width:18px;height:18px;border:1px solid #9aa3b2;margin-top:2px}
+  .mk-onay a{color:var(--lacivert);border-bottom:1px solid var(--sari)}
+  .mk-sms{font-size:.8125rem;color:#6b6b73;margin:0 0 20px 28px}
+  .mk-dugme{display:block;width:100%;background:var(--lacivert);color:#fff;border:0;font:inherit;font-size:1rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:16px}
+  .mk-alt{max-width:720px;margin:0 auto 40px;font-family:var(--sans);font-size:.75rem;color:#6b6b73;text-align:center;padding:0 20px}
+  @media (max-width:600px){
+    .mk-kart{margin:16px 12px 40px}
+    .mk-bas,.mk-govde{padding-inline:20px}
+    .mk-bas h1{font-size:1.7rem}
+    .mk-satir{grid-template-columns:1fr;gap:0}
+    .mk-ust img{height:40px}
+    .mk-ust span{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="mk-serit">MAKET · ulakBELL başvuru formu önerisi · Gerçek form Bilgi İşlem tarafından ulakBELL’de açılır</div>
+
+<header class="mk-ust"><div class="mk-ust-ic">
+  <img src="../assets/img/sdm-logo-yatay.svg" alt="Sultanbeyli Düşünce Merkezi">
+  <span>Sultanbeyli Belediyesi<br>ulakBELL başvuru sistemi</span>
+</div></header>
+
+<main class="mk-kart">
+  <div class="mk-bas">
+    <p class="etiket">İhtisas Halkaları · 2027 Bahar Dönemi</p>
+    <h1>Şehir ve Mekân Halkası</h1>
+    <dl>
+      <dt>Tarih</dt><dd>17 Şubat–21 Nisan 2027, her çarşamba 19.00–21.00</dd>
+      <dt>Yer</dt><dd>Sultanbeyli Düşünce Merkezi</dd>
+      <dt>Yürütücü</dt><dd>[belirlenecek]</dd>
+    </dl>
+  </div>
+
+  <form class="mk-govde" onsubmit="return false" aria-label="Maket form; veri göndermez">
+    <p class="mk-grup">Kimlik bilgileri</p>
+    <div class="mk-alan"><label>T.C. Kimlik No<i>*</i></label><input type="text" disabled></div>
+    <div class="mk-alan"><label>Doğum Tarihi<i>*</i></label>
+      <div class="mk-dt"><select disabled><option>Gün</option></select><select disabled><option>Ay</option></select><input type="text" placeholder="Yıl" disabled></div></div>
+    <div class="mk-satir">
+      <div class="mk-alan"><label>Ad<i>*</i></label><input type="text" disabled></div>
+      <div class="mk-alan"><label>Soyad<i>*</i></label><input type="text" disabled></div>
+    </div>
+
+    <p class="mk-grup">İletişim</p>
+    <div class="mk-satir">
+      <div class="mk-alan"><label>Cep Telefonu<i>*</i></label><input type="text" placeholder="05__ ___ __ __" disabled></div>
+      <div class="mk-alan"><label>E-posta<i>*</i></label><input type="text" disabled></div>
+    </div>
+    <div class="mk-alan"><label>İlçe<i>*</i></label><select disabled><option>--- seçin ---</option></select></div>
+
+    <p class="mk-grup">Eğitim ve meslek</p>
+    <div class="mk-satir">
+      <div class="mk-alan"><label>Eğitim Durumu<i>*</i></label><select disabled><option>--- seçin ---</option></select></div>
+      <div class="mk-alan"><label>Çalışma Durumu</label><select disabled><option>--- seçin ---</option></select></div>
+      <div class="mk-alan"><label>Mezun Olduğunuz / Devam Ettiğiniz Okul</label><input type="text" disabled></div>
+      <div class="mk-alan"><label>Bölüm</label><input type="text" disabled></div>
+    </div>
+    <div class="mk-alan"><label>Kurum / Unvan <span class="oneri">öneri</span></label><input type="text" disabled></div>
+
+    <p class="mk-grup">Halka hakkında <span class="oneri">öneri</span></p>
+    <div class="mk-alan"><label>Bu halkaya neden katılmak istiyorsunuz?<i>*</i></label><textarea placeholder="Birkaç cümleyle" disabled></textarea></div>
+    <div class="mk-alan"><label>Alanla ilgili okuduğunuz eserler</label><textarea placeholder="Yazar, eser adı" disabled></textarea></div>
+    <div class="mk-alan"><label>İlana nereden ulaştınız?</label><select disabled><option>Web sitesi · eBülten · Instagram · X · Tavsiye · Diğer</option></select></div>
+
+    <p class="mk-not">* Başvurular yürütücü tarafından değerlendirilir; sonuç SMS ya da e-posta ile bildirilir.<br>* Kontenjan sınırlıdır; katılımcıların her oturuma okumaları yaparak hazırlıklı gelmesi beklenir.</p>
+
+    <div class="mk-onay"><span class="kutu"></span><span><a href="#">KVKK Aydınlatma Metni</a>’ni okudum, kabul ediyorum.</span></div>
+    <p class="mk-sms">SMS ile doğrulama yapılacaktır.</p>
+    <button class="mk-dugme" type="button" disabled>Kayıt Oluştur</button>
+  </form>
+</main>
+
+<p class="mk-alt">Kırmızı yıldızlı alanlar zorunlu. “Öneri” etiketli alanlar İnsan ve Şehir formunda yok; halkalar için eklenmesi önerilir.</p>
+</body>
+</html>

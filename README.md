@@ -17,7 +17,7 @@ assets/         css, js, fonts, img, pdf (İnşa dergisi PDF'leri, ~100 MB)
 bulten/         eBülten 01 e-posta şablonu ve görselleri (isteğe bağlı)
 ```
 
-**Yüklenmeyecekler:** `_kaynak/`, `_araclar/`, `PROJE.md`, `README.md`, `.git*`.
+**Yüklenmeyecekler:** `_kaynak/`, `_araclar/`, `_tasarim/`, `PROJE.md`, `README.md`, `.git*`.
 
 Bütün bağlantılar göreli olduğu için site `/demo/` alt dizininde de kökte de çalışır.
 
@@ -45,6 +45,11 @@ Kökteki `*.html` dosyaları **üretilir**, elle düzenlenmez.
 3. Derleme: `python _araclar/olustur.py` (yalnızca Python standart kitaplığı)
 4. İhtisas Halkaları dönem programı: `_kaynak/veri/halkalar.json` → kartlar ve `halka-*.html` sayfaları.
    Kayıt Ol düğmesi her halkanın ulakBELL WebBasvuru adresine gider (`ulak` alanı; ayrıntı PROJE.md).
+
+`_tasarim/`: yalnızca inceleme için, sunucuya yüklenmez.
+- `ulak-maket.html`: ulakBELL başvuru formu için alan önerisi (maket, veri göndermez; gerçek form Bilgi İşlem'ce ulakBELL'de açılır).
+  Yerel sunucuda http://127.0.0.1:8765/_tasarim/ulak-maket.html
+- `onizleme/`: İhtisas Halkaları ekran görüntüleri; 4–5 numaralar `ulak` adresi girilince görünecek etkin "Kayıt Ol" hâlidir.
 
 `_araclar/` altındaki görsel/PDF/ekran araçları (PowerShell, InDesign JSX) özgün dosyaların bulunduğu
 tasarım bilgisayarına göre yazılmıştır; çıktıları depoya işlenmiş olduğundan demo için gerekmez.
