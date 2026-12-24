@@ -293,7 +293,6 @@ def program_sayfasi(p):
       <div class="hkd-kutu">
         <p class="etiket">Program bilgileri</p>
         <dl>
-          <div><dt>Yürütücü</dt><dd>{escape(p['yurutucu'])}</dd></div>
           <div><dt>Tarihler</dt><dd>{program_tarih(p)}</dd></div>
           <div><dt>Gün ve saat</dt><dd>Her {program_gun(p)} · {p['saat']}</dd></div>
           <div><dt>Yer</dt><dd>{escape(VERI['yer'])}</dd></div>
