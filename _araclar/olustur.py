@@ -9,7 +9,8 @@ Künye örneği (dosyanın ilk satırı):
 İhtisas Halkaları: _kaynak/veri/halkalar.json okunur;
   {{HALKA_KARTLARI}}  → dönem kartları (ihtisas-halkalari.html)
   {{HALKA_BAG:slug}}  → ilgili halka sayfasına bağlantı
-  halka-<slug>.html   → her halka için ayrıntı sayfası
+  {{GUNCEL_PROGRAM}}  → tarihi kesinleşmiş programlar ("programlar" listesi)
+  halka-<slug>.html   → her halka ve program için ayrıntı sayfası
 
 Çalıştırma:  python _araclar/olustur.py
 """
@@ -99,7 +100,7 @@ def kart(h):
 
 
 def kartlar_html():
-    uyari = ('\n      <p class="hk-taslak">Taslak: yürütücüler, tarihler ve saatler koordinatörden bekleniyor; '
+    uyari = ('\n      <p class="hk-taslak">Taslak: bu bölümdeki altı halkanın yürütücüleri, tarihleri ve saatleri henüz kesinleşmedi; '
              'kayıtlar ulakBELL başvuru formları hazırlanınca açılacak.</p>') if VERI['taslak'] else ''
     return (f'''<section class="bolum hk-donem" id="donem-programi" aria-labelledby="dp-bas">
     <div class="kap">
@@ -196,6 +197,120 @@ def halka_sayfasi(h):
 
 
 # ---------------------------------------------------------------------------
+# Kesinleşmiş programlar (oturum oturum tarihli; halkalar.json → "programlar")
+# ---------------------------------------------------------------------------
+PROGRAMLAR = VERI.get('programlar', [])
+for p in PROGRAMLAR:
+    for o in p['oturumlar']:
+        o['_t'] = datetime.date.fromisoformat(o['tarih'])
+
+
+def program_tarih(p):
+    b, s = p['oturumlar'][0]['_t'], p['oturumlar'][-1]['_t']
+    if (b.year, b.month) == (s.year, s.month):
+        return f'{b.day}–{tarih(s)}'
+    return f'{tarih(b, b.year != s.year)}–{tarih(s)}'
+
+
+def program_gun(p):
+    return GUNLER[p['oturumlar'][0]['_t'].weekday()].lower()
+
+
+def program_oturumlar(p):
+    parca = []
+    for baslik, acik in (('Lisansüstü araştırmacılar için', False), ('Herkese açık seminer', True)):
+        satir = ''.join(
+            f'<li><time datetime="{o["tarih"]}">{tarih(o["_t"], False)}</time><div>{escape(o["baslik"])}'
+            + (f'<small>{escape(o["not"])}</small>' if o['not'] else '') + '</div></li>'
+            for o in p['oturumlar'] if o['acik'] == acik)
+        if satir:
+            parca.append(f'<div class="hkp-grup{" hkp-grup--acik" if acik else ""}"><p>{baslik}</p><ul>{satir}</ul></div>')
+    return '\n'.join(parca)
+
+
+def program_afis(p, sinif, yukleme=True):
+    lazy = ' loading="lazy"' if yukleme else ''
+    return (f'<img class="{sinif}" src="assets/img/halka/{escape(p["afis"])}" width="1080" height="1350" '
+            f'alt="{escape(p["baslik"])} afişi: {escape(p["yurutucu"])}, {program_tarih(p)}"{lazy}>')
+
+
+def programlar_html():
+    if not PROGRAMLAR:
+        return ''
+    parca = '\n'.join(f"""      <article class="hkp">
+        <a class="hkp-afis-bag" href="halka-{p['slug']}.html" tabindex="-1" aria-hidden="true">{program_afis(p, 'hkp-afis')}</a>
+        <div>
+          <p class="etiket">{program_tarih(p)} · Her {program_gun(p)} {p['saat']}</p>
+          <h3><a href="halka-{p['slug']}.html">{escape(p['baslik'])}</a></h3>
+          <p class="hkp-alt">{escape(p['alt_baslik'])}</p>
+          <p class="hk-kart-kisi">{escape(p['yurutucu'])}</p>
+          {program_oturumlar(p)}
+          <a class="dugme dugme--dolu ok" href="halka-{p['slug']}.html">Program ayrıntıları</a>
+        </div>
+      </article>""" for p in PROGRAMLAR)
+    return f"""<section class="bolum hkp-bolum" id="guncel-program" aria-labelledby="gp-bas">
+    <div class="kap">
+      <div class="bolum-bas"><div><p class="etiket">İhtisas Halkaları</p><h2 id="gp-bas">Güncel program</h2></div></div>
+{parca}
+    </div>
+  </section>
+
+  """
+
+
+def program_sayfasi(p):
+    baglam = '\n'.join(f'        <p>{escape(x)}</p>' for x in p['baglam'])
+    ulak_not = ('Kayıt formu Sultanbeyli Belediyesi’nin ulakBELL sisteminde yeni sekmede açılır.'
+                if p['ulak'] else 'Başvuru formu hazırlandığında bu düğme etkinleşecek.')
+    govde = f"""<main id="icerik" class="hkd">
+
+  <header class="sayfa-bas hkd-bas">
+    <div class="kap">
+      <nav class="iz" aria-label="Konum"><a href="index.html">Ana sayfa</a><span>/</span><a href="ihtisas-halkalari.html">İhtisas Halkaları</a><span>/</span><span aria-current="page">{escape(p['baslik'])}</span></nav>
+      <p class="etiket">İhtisas Halkaları · {escape(p['donem'])}</p>
+      <h1>{escape(p['baslik'])}</h1>
+      <p class="hkp-alt">{escape(p['alt_baslik'])}</p>
+      <p class="hkd-kisi">{escape(p['yurutucu'])}</p>
+    </div>
+  </header>
+
+  <div class="kap hkd-ic">
+    <article class="hkd-ana">
+      <section aria-labelledby="pr-bas">
+        <h2 id="pr-bas">Program</h2>
+        {program_oturumlar(p)}
+      </section>
+
+      <section aria-labelledby="hb-bas">
+        <h2 id="hb-bas">Program hakkında</h2>
+{baglam}
+      </section>
+
+      {program_afis(p, 'hkp-afis hkp-afis--sayfa')}
+    </article>
+
+    <aside class="hkd-yan" aria-label="Program bilgileri ve kayıt">
+      <div class="hkd-kutu">
+        <p class="etiket">Program bilgileri</p>
+        <dl>
+          <div><dt>Yürütücü</dt><dd>{escape(p['yurutucu'])}</dd></div>
+          <div><dt>Tarihler</dt><dd>{program_tarih(p)}</dd></div>
+          <div><dt>Gün ve saat</dt><dd>Her {program_gun(p)} · {p['saat']}</dd></div>
+          <div><dt>Yer</dt><dd>{escape(VERI['yer'])}</dd></div>
+        </dl>
+        {kayit_dugmesi(p, 'hkd-kayit')}
+        <p class="hkd-not">{ulak_not}</p>
+      </div>
+    </aside>
+  </div>
+
+</main>"""
+    aciklama = (f'{p["baslik"]}: {p["alt_baslik"]}. {p["yurutucu"]}, {program_tarih(p)}, '
+                f'her {program_gun(p)} {p["saat"]}. Sultanbeyli Düşünce Merkezi İhtisas Halkaları.')
+    sayfa_yaz(f'halka-{p["slug"]}.html', govde, p['baslik'], escape(aciklama), 'ihtisas')
+
+
+# ---------------------------------------------------------------------------
 # Sayfalar
 # ---------------------------------------------------------------------------
 for sayfa in sorted((KAYNAK / 'sayfalar').glob('*.html')):
@@ -209,6 +324,7 @@ for sayfa in sorted((KAYNAK / 'sayfalar').glob('*.html')):
                 kunye[k.strip()] = v.strip()
         metin = metin[m.end():]
     metin = metin.replace('{{HALKA_KARTLARI}}', kartlar_html())
+    metin = metin.replace('{{GUNCEL_PROGRAM}}', programlar_html())
     metin = re.sub(r'\{\{HALKA_BAG:([a-z-]+)\}\}',
                    lambda m: f'<a class="bag hk-bag" href="halka-{m.group(1)}.html">{escape(VERI["donem_kisa"])} halkası ve kayıt</a>',
                    metin)
@@ -216,3 +332,5 @@ for sayfa in sorted((KAYNAK / 'sayfalar').glob('*.html')):
 
 for h in HALKALAR:
     halka_sayfasi(h)
+for p in PROGRAMLAR:
+    program_sayfasi(p)

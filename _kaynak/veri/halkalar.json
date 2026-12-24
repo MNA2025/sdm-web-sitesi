@@ -9,6 +9,51 @@
     "Kontenjan sınırlıdır; başvurular yürütücü tarafından değerlendirilir ve sonuç SMS ya da e-posta ile bildirilir.",
     "Katılımcıların her oturuma okumaları yaparak hazırlıklı gelmesi beklenir."
   ],
+  "programlar": [
+    {
+      "slug": "bir-temeddun-hareketi",
+      "baslik": "Bir Temeddün Hareketi",
+      "alt_baslik": "İslâm Felsefe–Bilim Tarihini Şehirler Üzerinden Okumak",
+      "yurutucu": "Prof. Dr. İhsan Fazlıoğlu",
+      "donem": "Ocak 2027",
+      "saat": "13.00–14.30",
+      "ulak": "",
+      "afis": "2027-01-bir-temeddun-hareketi.jpg",
+      "oturumlar": [
+        {
+          "tarih": "2027-01-09",
+          "baslik": "Şehri Metafizik–İle İdrâk Etmek",
+          "acik": false,
+          "not": ""
+        },
+        {
+          "tarih": "2027-01-16",
+          "baslik": "İslâm Temeddününün Kurucu Şehirleri",
+          "acik": false,
+          "not": ""
+        },
+        {
+          "tarih": "2027-01-23",
+          "baslik": "İslâm–Türk Temeddününün Taşıyıcı Şehirleri",
+          "acik": false,
+          "not": ""
+        },
+        {
+          "tarih": "2027-01-30",
+          "baslik": "Şehri Yeniden Düşünmek: Mekân, Hâfıza ve Temeddün",
+          "acik": true,
+          "not": "Seminer, Kapanış ve Değerlendirme Oturumu"
+        }
+      ],
+      "baglam": [
+        "İnsan Kâinât’ta yaşar, ancak âlemde hayat sürer; şehir, Kâinât’ın âleme dönüşmesinin mekândaki tahakkuku ve İlk İlke, Evren ve İnsan ile bu üçü arasındaki ilişkilere dair tasavvurun cisimleşmiş hâlidir. “Bir Temeddün Hareketi: İslâm Felsefe–Bilim Tarihini Şehirler Üzerinden Okumak” başlıklı seminer dizisi, İslâm felsefe–bilim tarihini, bu tasavvurun teşekkül ettiği, işlendiği ve aktarıldığı şehirler üzerinden incelemeyi amaçlar. Dizide temeddün, tedrîcî ve ihtiyarî bir vetîre olarak ele alınır; şehir de bu vetîrenin hem hâsılası hem de taşıyıcısı kabul edilir. Üçü özel, biri genel dört oturumdan oluşan program, nazarî çerçevenin kurulmasından tarihî örneklerin tahliline, oradan da şehrin bugün yeniden düşünülmesine doğru ilerleyen bir tertip takip eder.",
+        "“Şehri Metafizik–İle İdrâk Etmek” başlıklı birinci özel seminerde, mekânın varlık, bilgi ve değer cihetlerinden kuruluşu incelenir ve bir temeddünün Hayat Görüşü ile Metafizik Çanağının şehirde hangi yollarla cisimleştiği sorulur.",
+        "“İslâm Temeddününün Kurucu Şehirleri” başlıklı ikinci özel seminerde, kadîm havzaların birikiminin nasıl tevârüs, temellük ve temessül edildiği, bu sürecin tercüme ve telif ile nasıl yeni bir felsefe–bilim dizgesine dönüştüğü ele alınır.",
+        "“İslâm–Türk Temeddününün Taşıyıcı Şehirleri” başlıklı üçüncü özel seminerde ise bu dizgenin yeni coğrafyalarda tahkîk, tedkîk ve tahrîr yoluyla nasıl yeniden üretildiği, ilmî sürekliliğin hangi kurumlar, eserler ve âlimler üzerinden sağlandığı araştırılır.",
+        "“Şehri Yeniden Düşünmek: Mekân, Hâfıza ve Temeddün” başlıklı genel seminer, önceki üç oturumda elde edilen sonuçları mekân ile hâfıza arasındaki nispet açısından terkip eder ve günümüz şehrinin hangi âlem tasavvuruna dayandığını müzâkereye açar. Böylece dizi, şehri tarihî hâdiselerin yalnızca sahnesi olarak gören yaklaşımın ötesine geçerek, onu felsefe–bilim tarihinin kurucu bir unsuru olarak okumaya imkân veren bir usûl teklif eder."
+      ]
+    }
+  ],
   "halkalar": [
     {
       "slug": "dusunce-medeniyet",
