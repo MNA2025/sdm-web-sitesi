@@ -218,7 +218,7 @@ def program_gun(p):
 
 def program_oturumlar(p):
     parca = []
-    for baslik, acik in (('Lisansüstü araştırmacılar için', False), ('Herkese açık seminer', True)):
+    for baslik, acik in (('Lisansüstü öğrenciler ve araştırmacılar için', False), ('Herkese açık seminer', True)):
         satir = ''.join(
             f'<li><time datetime="{o["tarih"]}">{tarih(o["_t"], False)}</time><div>{escape(o["baslik"])}'
             + (f'<small>{escape(o["not"])}</small>' if o['not'] else '') + '</div></li>'
