@@ -14,11 +14,15 @@
       "slug": "bir-temeddun-hareketi",
       "baslik": "Bir Temeddün Hareketi",
       "alt_baslik": "İslâm Felsefe–Bilim Tarihini Şehirler Üzerinden Okumak",
-      "yurutucu": "Prof. Dr. İhsan Fazlıoğlu",
+      "yurutucu": "İhsan Fazlıoğlu",
+      "kurum": "İstanbul Medeniyet Üniversitesi",
       "donem": "Ocak 2027",
-      "saat": "13.00–14.30",
+      "saat": "14.00–15.30",
       "ulak": "",
-      "afis": "2027-01-bir-temeddun-hareketi.jpg",
+      "afisler": [
+        {"dosya": "2027-01-bir-temeddun-hareketi-lisansustu.jpg", "alt": "Bir Temeddün Hareketi afişi, lisansüstü araştırmacılar için: 9, 16 ve 23 Ocak 2027"},
+        {"dosya": "2027-01-bir-temeddun-hareketi-herkese-acik.jpg", "alt": "Şehri Yeniden Düşünmek afişi, herkese açık seminer: 30 Ocak 2027"}
+      ],
       "oturumlar": [
         {
           "tarih": "2027-01-09",

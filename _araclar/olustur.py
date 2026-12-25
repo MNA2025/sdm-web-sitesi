@@ -228,22 +228,26 @@ def program_oturumlar(p):
     return '\n'.join(parca)
 
 
-def program_afis(p, sinif, yukleme=True):
-    lazy = ' loading="lazy"' if yukleme else ''
-    return (f'<img class="{sinif}" src="assets/img/halka/{escape(p["afis"])}" width="1080" height="1350" '
-            f'alt="{escape(p["baslik"])} afişi: {escape(p["yurutucu"])}, {program_tarih(p)}"{lazy}>')
+def program_afis(a):
+    return (f'<img class="hkp-afis" src="assets/img/halka/{escape(a["dosya"])}" width="1080" height="1350" '
+            f'alt="{escape(a["alt"])}" loading="lazy">')
+
+
+def program_kisi(p, sinif):
+    kurum = f'<span class="hkp-kurum">{escape(p["kurum"])}</span>' if p.get('kurum') else ''
+    return f'<p class="{sinif}">{escape(p["yurutucu"])}{kurum}</p>'
 
 
 def programlar_html():
     if not PROGRAMLAR:
         return ''
     parca = '\n'.join(f"""      <article class="hkp">
-        <a class="hkp-afis-bag" href="halka-{p['slug']}.html" tabindex="-1" aria-hidden="true">{program_afis(p, 'hkp-afis')}</a>
+        <a class="hkp-afis-bag" href="halka-{p['slug']}.html" tabindex="-1" aria-hidden="true">{program_afis(p['afisler'][0])}</a>
         <div>
           <p class="etiket">{program_tarih(p)} · Her {program_gun(p)} {p['saat']}</p>
           <h3><a href="halka-{p['slug']}.html">{escape(p['baslik'])}</a></h3>
           <p class="hkp-alt">{escape(p['alt_baslik'])}</p>
-          <p class="hk-kart-kisi">{escape(p['yurutucu'])}</p>
+          {program_kisi(p, 'hk-kart-kisi')}
           {program_oturumlar(p)}
           <a class="dugme dugme--dolu ok" href="halka-{p['slug']}.html">Program ayrıntıları</a>
         </div>
@@ -270,7 +274,7 @@ def program_sayfasi(p):
       <p class="etiket">İhtisas Halkaları · {escape(p['donem'])}</p>
       <h1>{escape(p['baslik'])}</h1>
       <p class="hkp-alt">{escape(p['alt_baslik'])}</p>
-      <p class="hkd-kisi">{escape(p['yurutucu'])}</p>
+      {program_kisi(p, 'hkd-kisi')}
     </div>
   </header>
 
@@ -286,7 +290,7 @@ def program_sayfasi(p):
 {baglam}
       </section>
 
-      {program_afis(p, 'hkp-afis hkp-afis--sayfa')}
+      <div class="hkp-afisler">{''.join(program_afis(a) for a in p['afisler'])}</div>
     </article>
 
     <aside class="hkd-yan" aria-label="Program bilgileri ve kayıt">

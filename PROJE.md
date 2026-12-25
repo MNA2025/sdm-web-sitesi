@@ -131,8 +131,8 @@ Koordinatörün isteği: İnsan ve Şehir Akademisi'ndeki "İnşa Okumaları" ya
 - [ ] **Bilgi İşlem'den:** 6 halka için ulakBELL formları ve adresleri; formun başlığında halka adı, tarih ve yer.
 ### Kesinleşmiş programlar (2026-12-24)
 - `halkalar.json` → `programlar`: oturum oturum tarihli gerçek programlar; altı taslak halkadan ayrıdır. "Güncel program" bölümü ve `halka-<slug>.html` üretilir.
-- İlk program: **Bir Temeddün Hareketi**, Prof. Dr. İhsan Fazlıoğlu, 9–30 Ocak 2027 cumartesi 13.00–14.30. İlk üç oturum lisansüstü araştırmacılara, 30 Ocak herkese açık.
-- Afiş: Alternatif B (takvim); kaynağı `Postlar/2027-01 Bir Temeddün Hareketi/kaynak/` (depo dışında).
+- İlk program: **Bir Temeddün Hareketi**, İhsan Fazlıoğlu (hocanın isteğiyle unvansız; İstanbul Medeniyet Üniversitesi), 9–30 Ocak 2027 cumartesi 14.00–15.30. İlk üç oturum lisansüstü araştırmacılara, 30 Ocak herkese açık.
+- Afişler (2026-12-25 seçimi): Afiş 1 – Lisansüstü, Afiş 2 – Herkese Açık Seminer (`afisler` listesi; İhtisas Halkaları sayfasında ilki görünür). Kaynağı `Postlar/2027-01 Bir Temeddün Hareketi/kaynak/` (depo dışında).
 - Bekleyen: ulakBELL başvuru adresi (`ulak`); tarih–konu eşleşmesi ve yer için koordinatör teyidi.
 
 ## Revizyon günlüğü
